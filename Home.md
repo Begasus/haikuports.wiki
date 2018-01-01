@@ -4,21 +4,22 @@
 
 * GNUPG:
 
-[ ] gnupg, bump version
+-[x] gnupg, bump version https://github.com/haikuports/haikuports/pull/2035
 
-[x] libassuan, bump version https://github.com/Begasus/haikuports/commit/c04145fcd6bcbfc6ed3aebe96936c417e9725822
+-[x] libassuan, bump version https://github.com/haikuports/haikuports/pull/2036
 
-[  ] libgcrypt, bump version
+-[ ] libgcrypt, bump version
 
-[  ] pinentry, bump version
+-[ ] pinentry, bump version
 
-[  ] gpgme, bump version
+-[ ] gpgme, bump version
 
-[  ] GnuPG 1.4, bump version
+-[ ] GnuPG 1.4, bump version
+
 
 * X11:
 
-[ ] xserver-sdl2, wip
+-[] xserver-sdl2, wip
 
 * Games:
 
