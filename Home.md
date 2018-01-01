@@ -19,3 +19,7 @@
 * X11:
 
 [ ] xserver-sdl2, wip
+
+* Games:
+
+[ ] OpenClonk, WIP/GCI https://github.com/Begasus/haikuports/commit/ea8568eb492422831007677581ce68db2c5e34e3
