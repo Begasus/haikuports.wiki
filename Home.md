@@ -6,7 +6,7 @@
 
 [ ] gnupg, bump version
 
-[x] libassuan, bump version
+[x] libassuan, bump version https://github.com/Begasus/haikuports/commit/c04145fcd6bcbfc6ed3aebe96936c417e9725822
 
 [  ] libgcrypt, bump version
 
