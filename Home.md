@@ -8,7 +8,7 @@
 
 -[x] libassuan, bump version https://github.com/haikuports/haikuports/pull/2036
 
--[ ] libgcrypt, bump version
+-[x] libgcrypt, bump version
 
 -[ ] pinentry, bump version
 
