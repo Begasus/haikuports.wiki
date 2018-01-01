@@ -8,6 +8,14 @@
 
 [x] libassuan, bump version
 
+[  ] libgcrypt, bump version
+
+[  ] pinentry, bump version
+
+[  ] gpgme, bump version
+
+[  ] GnuPG 1.4, bump version
+
 * X11:
 
 [ ] xserver-sdl2, wip
