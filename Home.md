@@ -10,7 +10,7 @@
 
 -[x] gnupg, bump version https://github.com/haikuports/haikuports/pull/2035
 
--[x] libassuan, bump version https://github.com/haikuports/haikuports/pull/2036
+-[x] libassuan, bump version
 
 -[x] libgcrypt, bump version https://github.com/Begasus/haikuports/commit/aaef2df3c1252d02a3f016178b048b03c4a78a05
 
