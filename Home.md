@@ -2,6 +2,10 @@
 
 ## I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+* mutt
+
+-[  ] bump version
+
 * GNUPG:
 
 -[x] gnupg, bump version https://github.com/haikuports/haikuports/pull/2035
