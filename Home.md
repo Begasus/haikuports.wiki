@@ -4,21 +4,21 @@
 
 * mutt
 
--[  ] bump version
+-[  ] bump version to 1.9.2
 
 * GNUPG:
 
--[x] gnupg, bump version https://github.com/haikuports/haikuports/pull/2035
+-[x] gnupg, bump version to 2.2.4 https://github.com/haikuports/haikuports/pull/2035
 
--[x] libassuan, bump version
+-[x] libassuan, bump version to 2.5.1
 
--[x] libgcrypt, bump version https://github.com/Begasus/haikuports/commit/aaef2df3c1252d02a3f016178b048b03c4a78a05
+-[x] libgcrypt, bump version to 1.8.2 https://github.com/haikuports/haikuports/pull/2039
 
--[ ] pinentry, bump version
+-[ ] pinentry, bump version to 1.1.0
 
--[ ] gpgme, bump version
+-[ ] gpgme, bump version to 1.10.0
 
--[ ] GnuPG 1.4, bump version
+-[x] GnuPG 1.4, bump version to 1.4.22 https://github.com/haikuports/haikuports/pull/2035
 
 
 * X11:
