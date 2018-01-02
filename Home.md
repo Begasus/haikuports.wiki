@@ -16,7 +16,7 @@
 
 -[ ] pinentry, bump version to 1.1.0
 
--[ ] gpgme, bump version to 1.10.0
+-[ ] gpgme, bump version to 1.10.0, KDL https://github.com/haikuports/haikuports/issues/2040
 
 -[x] GnuPG 1.4, bump version to 1.4.22 https://github.com/haikuports/haikuports/pull/2035
 
