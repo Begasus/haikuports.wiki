@@ -24,11 +24,11 @@
 
 -[x] gnupg, bump version to 2.2.4 https://github.com/haikuports/haikuports/pull/2035
 
--[x] libassuan, bump version to 2.5.1
+-[x] libassuan, bump version to 2.5.1 https://github.com/haikuports/haikuports/pull/2133
 
 -[x] libgcrypt, bump version to 1.8.2 https://github.com/haikuports/haikuports/pull/2039
 
--[ ] pinentry, bump version to 1.1.0
+-[x] pinentry, bump version to 1.1.0 https://github.com/haikuports/haikuports/pull/1234
 
 -[ ] gpgme, bump version to 1.10.0, KDL https://github.com/haikuports/haikuports/issues/2040
 
