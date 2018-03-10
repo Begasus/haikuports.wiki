@@ -38,6 +38,7 @@
 * X11:
 
 -[ ] cairo, bump version to 1.14.12 (include glib)  https://github.com/haikuports/haikuports/pull/2226
+
 -[ ] xserver-sdl2, wip
 
 * Games:
