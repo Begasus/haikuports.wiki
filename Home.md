@@ -2,6 +2,19 @@
 
 ## I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+* vala PR ready
+
+-[ ] bump to version 0.36.12 https://github.com/haikuports/haikuports/pull/1920
+-[ ] create recipe for 0.38.8 https://github.com/haikuports/haikuports/pull/2256
+
+* graphviz PR ready
+
+-[ ] bump version to 2.40.1 (fix build) https://github.com/haikuports/haikuports/pull/2253
+
+* googletest  PR ready https://github.com/haikuports/haikuports/pull/2111
+
+-[ ] bump version to git checkout (1.9.0) (fix build for x86)
+
 * mutt
 
 -[  ] bump version to 1.9.2
@@ -23,6 +36,7 @@
 
 * X11:
 
+-[ ] cairo, bump version to 1.14.12 (include glib)  https://github.com/haikuports/haikuports/pull/2226
 -[ ] xserver-sdl2, wip
 
 * Games:
