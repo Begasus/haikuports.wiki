@@ -1,23 +1,23 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
-## jbigkit PR ready
+## jbigkit
 -[ ] bump to version 2.1, remove old bep file https://github.com/haikuports/haikuports/pull/2376
 
-## ntp PR ready (wip not working)
+## ntp (WIP not working)
 -[ ] bump version 4.2.8p11, remove old bep file https://github.com/haikuports/haikuports/pull/2378
 
-## loadpng PR ready
+## loadpng
 -[x] bump to version 1.5 https://github.com/haikuports/haikuports/pull/2381
 
-## vala PR ready
+## vala
 -[ ] bump to version 0.36.12 https://github.com/haikuports/haikuports/pull/1920
 
 -[ ] create recipe for 0.38.8 https://github.com/haikuports/haikuports/pull/2256
 
-## graphviz PR ready
+## graphviz
 -[ ] bump version to 2.40.1 (fix build) https://github.com/haikuports/haikuports/pull/2253
 
-## googletest PR ready 
+## googletest 
 -[x] bump version to git checkout (1.9.0) (fix build for x86) https://github.com/haikuports/haikuports/pull/2111
 
 ## mutt
@@ -37,8 +37,11 @@
 -[x] GnuPG 1.4, bump version to 1.4.22 https://github.com/haikuports/haikuports/pull/2035
 
 ## X11:
--[ ] cairo, bump version to 1.14.12 (include glib) https://github.com/haikuports/haikuports/pull/2226
--[ ] xserver-sdl2, wip
+-[ ] cairo, WIP, bump version to 1.14.12 (include glib) https://github.com/haikuports/haikuports/pull/2226
+
+-[ ] xserver-sdl2, WIP
 
 ## Games:
 -[ ] OpenClonk, WIP/GCI https://github.com/Begasus/haikuports/commit/ea8568eb492422831007677581ce68db2c5e34e3
+
+-[ ] MathColumns, WIP, https://github.com/haikuports/haikuports/pull/2115
