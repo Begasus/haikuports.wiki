@@ -1,5 +1,17 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+## xinetd
+-[ ] bump to version 2.3.15, remove old bep file https://github.com/haikuports/haikuports/pull/2056
+
+## luafilesystem
+-[ ] bump to version 1.7.0.2 https://github.com/haikuports/haikuports/pull/1955
+
+## gobject-introspection
+-[ ] bump to version 1.55.0 https://github.com/haikuports/haikuports/pull/1531
+
+## cylindrix WIP
+-[ ] update old bep file to working recipe https://github.com/haikuports/haikuports/pull/586
+
 ## jbigkit
 -[ ] bump to version 2.1, remove old bep file https://github.com/haikuports/haikuports/pull/2376
 
