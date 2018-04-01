@@ -22,7 +22,7 @@
 -[x] bump to version 1.5 https://github.com/haikuports/haikuports/pull/2381
 
 ## vala
--[ ] bump to version 0.36.12 https://github.com/haikuports/haikuports/pull/1920
+-[x] bump to version 0.36.12 https://github.com/haikuports/haikuports/pull/1920
 
 -[ ] create recipe for 0.38.8 https://github.com/haikuports/haikuports/pull/2256
 
