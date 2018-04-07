@@ -36,7 +36,7 @@
 -[x] bump version to git checkout (1.9.0) (fix build for x86) https://github.com/haikuports/haikuports/pull/2111
 
 ## mutt
--[ ] bump version to 1.9.2
+-[x] bump version to 1.9.1, https://github.com/haikuports/haikuports/pull/1671
 
 ## GNUPG:
 -[x] gnupg, bump version to 2.2.4 https://github.com/haikuports/haikuports/pull/2035
