@@ -30,7 +30,7 @@
 -[ ] create recipe for 0.40.1 https://github.com/haikuports/haikuports/pull/2256
 
 ## graphviz
--[ ] bump version to 2.40.1 (fix build) https://github.com/haikuports/haikuports/pull/2253
+-[x] bump version to 2.40.1 (fix build) https://github.com/haikuports/haikuports/pull/2253
 
 ## googletest 
 -[x] bump version to git checkout (1.9.0) (fix build for x86) https://github.com/haikuports/haikuports/pull/2111
