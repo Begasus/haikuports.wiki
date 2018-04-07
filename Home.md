@@ -1,5 +1,8 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+## libwebm
+-[ ] bump version to 1.0.0.27, remove old bep file https://github.com/haikuports/haikuports/pull/2426
+
 ## xinetd
 -[ ] bump to version 2.3.15, remove old bep file https://github.com/haikuports/haikuports/pull/2056
 
