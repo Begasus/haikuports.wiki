@@ -1,5 +1,8 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+## libs3
+-[ ] revive old bep file, https://github.com/haikuports/haikuports/pull/2495
+
 ## libwebm
 -[ ] bump version to 1.0.0.27, remove old bep file https://github.com/haikuports/haikuports/pull/2426
 
