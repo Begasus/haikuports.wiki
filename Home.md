@@ -33,7 +33,7 @@
 ## vala
 -[x] bump to version 0.36.12 https://github.com/haikuports/haikuports/pull/1920
 
--[ ] create recipe for 0.40.1 https://github.com/haikuports/haikuports/pull/2256
+-[x] create recipe for 0.40.1 https://github.com/haikuports/haikuports/pull/2256
 
 ## graphviz
 -[x] bump version to 2.40.1 (fix build) https://github.com/haikuports/haikuports/pull/2253
