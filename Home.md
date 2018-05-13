@@ -3,6 +3,15 @@
 ## erlang
 -[ ] fix build for secondaryArch (no PR yet)
 
+## minidlna
+-[ ] revive and bump old bep file to 1.2.1 https://github.com/haikuports/haikuports/pull/2466
+
+## libwebp
+-[ ] bump to version 1.0.0  https://github.com/haikuports/haikuports/pull/2500
+
+## lv2
+-[ ] revive and bump old bep file to 1.14.0 https://github.com/haikuports/haikuports/pull/2468
+
 ## naspro
 -[x] revive old bep file, bump to 0.2.91 and current 0.5.1 https://github.com/haikuports/haikuports/pull/2538
 
