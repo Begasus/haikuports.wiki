@@ -1,16 +1,22 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+## erlang
+-[ ] fix build for secondaryArch (no PR yet)
+
+## naspro
+-[x] revive old bep file, bump to 0.2.91 and current 0.5.1 https://github.com/haikuports/haikuports/pull/2538
+
 ## lgrep
--[ ] revive old bep file, https://github.com/haikuports/haikuports/pull/2536
+-[x] revive old bep file, https://github.com/haikuports/haikuports/pull/2536
 
 ## lemon
--[ ] revive old bep file, https://github.com/haikuports/haikuports/pull/2535
+-[x] revive old bep file, https://github.com/haikuports/haikuports/pull/2535
 
 ## libs3
--[ ] revive old bep file, https://github.com/haikuports/haikuports/pull/2495
+-[x] revive old bep file, https://github.com/haikuports/haikuports/pull/2495
 
 ## libwebm
--[ ] bump version to 1.0.0.27, remove old bep file https://github.com/haikuports/haikuports/pull/2426
+-[x] bump version to 1.0.0.27, remove old bep file https://github.com/haikuports/haikuports/pull/2426
 
 ## xinetd
 -[ ] bump to version 2.3.15, remove old bep file https://github.com/haikuports/haikuports/pull/2056
