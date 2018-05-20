@@ -1,5 +1,11 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+## aiksaurus
+-[ ] bump to version 1.2.2~git https://github.com/haikuports/haikuports/pull/2581
+
+## mini-xml
+-[ ] fix 2.6 recipe https://github.com/haikuports/haikuports/pull/2575
+
 ## erlang
 -[ ] fix build for secondaryArch (no PR yet)
 
