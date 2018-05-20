@@ -1,5 +1,8 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+## ballsmacker
+-[ ] new recipe https://github.com/haikuports/haikuports/pull/2583
+
 ## aiksaurus
 -[ ] bump to version 1.2.2~git https://github.com/haikuports/haikuports/pull/2581
 
