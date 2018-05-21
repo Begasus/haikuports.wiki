@@ -1,5 +1,8 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+## byacc
+-[ ] bump version to 20180510 https://github.com/haikuports/haikuports/pull/2593
+
 ## ballsmacker
 -[ ] new recipe https://github.com/haikuports/haikuports/pull/2583
 
