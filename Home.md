@@ -1,5 +1,8 @@
 # I'll try to sum up what I'm still working on or what needs to be done/or is missing:
 
+## abi_compliance_checker
+-[ ] bump version to 2.3, fix recipe https://github.com/haikuports/haikuports/pull/2594
+
 ## byacc
 -[ ] bump version to 20180510 https://github.com/haikuports/haikuports/pull/2593
 
