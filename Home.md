@@ -7,7 +7,7 @@
 -[ ] bump to version 1.2.2~git https://github.com/haikuports/haikuports/pull/2581
 
 ## mini-xml
--[ ] fix 2.6 recipe https://github.com/haikuports/haikuports/pull/2575
+-[x] fix 2.6 recipe https://github.com/haikuports/haikuports/pull/2575
 
 ## erlang
 -[ ] fix build for secondaryArch (no PR yet)
@@ -16,7 +16,7 @@
 -[ ] revive and bump old bep file to 1.2.1 https://github.com/haikuports/haikuports/pull/2466
 
 ## libwebp
--[ ] bump to version 1.0.0  https://github.com/haikuports/haikuports/pull/2500
+-[x] bump to version 1.0.0  https://github.com/haikuports/haikuports/pull/2500
 
 ## lv2
 -[ ] revive and bump old bep file to 1.14.0 https://github.com/haikuports/haikuports/pull/2468
