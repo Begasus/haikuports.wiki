@@ -1,6 +1,6 @@
 Bumping revision/versions for recipes still using lib:libpng (should be lib:libpng16)
 
-[ ] grafx2 https://github.com/Begasus/haikuports/commit/eeca21a3aab62c3d25cdb6c179a7f5bd290db299 revision
+[ ] grafx2 https://github.com/haikuports/haikuports/pull/3778 revision PR
 
 [ ] lcdproc https://github.com/haikuports/haikuports/pull/3777 revision PR
 
