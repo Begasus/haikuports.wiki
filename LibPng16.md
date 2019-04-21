@@ -1,18 +1,18 @@
 Bumping revision/versions for recipes still using lib:libpng (should be lib:libpng16)
 
-[ ] grafx2 https://github.com/haikuports/haikuports/blob/f38aa621d9be75ec0ca63e4805f9155ac759b82b/media-gfx/grafx2/grafx2-2.5.recipe revision
+[ ] grafx2 https://github.com/Begasus/haikuports/commit/eeca21a3aab62c3d25cdb6c179a7f5bd290db299 revision
 
-[ ] lcdproc https://github.com/haikuports/haikuports/pull/3777 revision
+[ ] lcdproc https://github.com/haikuports/haikuports/pull/3777 revision PR
 
-[ ] apng2gif https://github.com/haikuports/haikuports/pull/3771 revision
+[ ] apng2gif https://github.com/haikuports/haikuports/pull/3771 revision PR
 
-[ ] wizznic https://github.com/haikuports/haikuports/pull/3772 version
+[ ] wizznic https://github.com/haikuports/haikuports/pull/3772 version PR
 
-[ ] w6 https://github.com/haikuports/haikuports/pull/3773 revision (fix for gcc2)
+[ ] w6 https://github.com/haikuports/haikuports/pull/3773 revision (fix for gcc2) PR
 
-[ ] bgp https://github.com/haikuports/haikuports/pull/3776 version
+[ ] bgp https://github.com/haikuports/haikuports/pull/3776 version PR
 
-[ ] links https://github.com/haikuports/haikuports/pull/3743 version
+[ ] links https://github.com/haikuports/haikuports/pull/3743 version PR
 
 [ ] visualboyadvance https://github.com/haikuports/haikuports/blob/7e5f711456dd0d016b0e518ee4d63b23a86369eb/games-emulation/visualboyadvance/visualboyadvance-1.8.recipe
 
