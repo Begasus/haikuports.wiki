@@ -1,4 +1,4 @@
-# Collecting git commands:
+# Usefull git commands:
 
 ## Checking out remote repositories:
 
