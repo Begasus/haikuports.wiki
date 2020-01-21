@@ -63,3 +63,10 @@
 ## Delete a upstream merged branch:
 * **git push origin :"branchname"** (this will delete the remote branch)
 * **git branch -D "branchname"** (this will delete your locale branch)
+
+## Checkout a remote branch
+* Pull another remote branch from Github to a local branch
+* **git clone "repository"**
+* **cd "repository**
+* **git fetch origin** (make sure the origin is setup to track remote repository with **git remote -v**)
+* **git checkout --track origin/"remote_branch"**
