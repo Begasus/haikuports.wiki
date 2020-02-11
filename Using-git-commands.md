@@ -1,7 +1,11 @@
 # Usefull git commands:
 
 ## Checking out remote repositories:
-* **git remote -v** (this will tell you your remote branch, usually origin)
+* **git remote -v** (this will tell you your remote repository, usually origin)
+
+## Checking out remote/local branches:
+* **git branch -r** (this will tell you your remote branches)
+* **git branch -a** (this will tell you your local branches)
 
 ## Checking out upstream repository:
 * Sometimes you forked a github repository to your own account on github, to make sure your master branch is up to date with the upstream branch you need to add the upstream branch with git.
