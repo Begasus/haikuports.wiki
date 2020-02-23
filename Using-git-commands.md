@@ -62,7 +62,7 @@
 
 ## Create a pull-request:
 * After you successfully pushed your local changes to your remote fork head over to github, github will show you your local changes and provide you with a link to create the pull request.
-* Check the actual pull request before filing it to see the changes made by you are what you want them be.
+* Check the actual pull request before filing it to see the changes made by you are what you want them to be.
 
 ## Delete a upstream merged branch:
 * **git push origin :"branchname"** (this will delete the remote branch)
