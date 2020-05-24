@@ -15,6 +15,8 @@
 * Check with "**git status**" if your local branch is up to date with the remote branch.
 * Redirecting your remote url to another repository
 * **git remote set-url origin** "url git"
+* Renaming origin/upstream
+* **git remote rename** "old" "new"
 
 ## Checking out a new branch:
 * **git checkout master** (In case you already have branches installed make sure you switch to master branch)
