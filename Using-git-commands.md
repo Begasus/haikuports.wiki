@@ -13,6 +13,8 @@
 * **git pull upstream master** (pull the latest changes to your local origin branch)
 * **git push origin master** (push the latest changes to your remote origin branch)
 * Check with "**git status**" if your local branch is up to date with the remote branch.
+* Redirecting your remote url to another repository
+* **git remote set-url origin** https://github.com/USERNAME/REPOSITORY.git
 
 ## Checking out a new branch:
 * **git checkout master** (In case you already have branches installed make sure you switch to master branch)
