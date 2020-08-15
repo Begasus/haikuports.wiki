@@ -75,6 +75,6 @@
 ## Checkout a remote branch
 * Pull another remote branch from Github to a local branch
 * **git clone "repository"**
-* **cd "repository**
+* **cd "repository"**
 * **git fetch origin** (make sure the origin is setup to track remote repository with **git remote -v**)
 * **git checkout --track origin/"remote_branch"**
