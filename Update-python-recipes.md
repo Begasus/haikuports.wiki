@@ -1,11 +1,11 @@
 # Starting with pytest and dependencies:
 
-- [ ] pytest-6.1.1
-    - [ ] importlib_metadata-2.0.0
-    - [ ] more_itertools-8.5.0
-    - [ ] attrz-20.2.0
-    - [ ] pluggy-0.13.1
-        - [ ] six-1.15.0-2
-    - [ ] atomicwrites-1.4.0
-    - [ ] packaging-20.4
-    - [ ] py-1.9.0
+- [x] pytest-6.1.1
+    - [x] importlib_metadata-2.0.0
+    - [x] more_itertools-8.5.0
+    - [x] attrz-20.2.0
+    - [x] pluggy-0.13.1
+        - [x] six-1.15.0-2
+    - [x] atomicwrites-1.4.0
+    - [x] packaging-20.4
+    - [x] py-1.9.0
