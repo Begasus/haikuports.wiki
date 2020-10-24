@@ -1,6 +1,6 @@
 # Starting with pytest and dependencies:
 
-- [x] pytest-6.1.1
+- [ ] pytest-6.1.1
     - [x] importlib_metadata-2.0.0
     - [x] more_itertools-8.5.0
     - [x] attrz-20.2.0
