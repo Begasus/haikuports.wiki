@@ -5,7 +5,9 @@
     - [x] more_itertools-8.5.0
     - [x] attrz-20.2.0
     - [x] pluggy-0.13.1
-        - [x] six-1.15.0-2
+        - [x] six-1.15.0-2 (revbump)
     - [x] atomicwrites-1.4.0
     - [x] packaging-20.4
     - [x] py-1.9.0
+    - [x] toml-0.10.1 (new recipe)
+    - [ ] ...
