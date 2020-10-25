@@ -5,7 +5,7 @@
         - [x] zipp-3.3.2 (new recipe)
             - [x] setuptools-42.0.0
     - [x] more_itertools-8.5.0
-    - [x] attrz-20.2.0
+    - [x] attrs-20.2.0
     - [x] pluggy-0.13.1
         - [x] six-1.15.0-2 (revbump)
     - [x] atomicwrites-1.4.0
