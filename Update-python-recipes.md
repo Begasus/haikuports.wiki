@@ -13,5 +13,5 @@
     - [x] py-1.9.0
     - [x] toml-0.10.1 (new recipe)
     - [x] iniconfig-1.1.1 (new recipe)
-    - [ ] pyparsing-2.4.7 (new recipe)
+    - [x] pyparsing-2.4.7 (new recipe)
 ...
