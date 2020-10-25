@@ -3,7 +3,7 @@
 - [x] pytest-6.1.1
     - [x] importlib_metadata-2.0.0
         - [x] zipp-3.3.2 (new recipe)
-            - [x] setuptools-42.0.0
+            - [x] setuptools-42.0.0 (merged)
     - [x] more_itertools-8.5.0
     - [x] attrs-20.2.0
     - [x] pluggy-0.13.1
