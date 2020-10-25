@@ -3,6 +3,7 @@
 - [x] pytest-6.1.1
     - [x] importlib_metadata-2.0.0
         - [x] zipp-3.3.2 (new recipe)
+            - [x] setuptools-42.0.0
     - [x] more_itertools-8.5.0
     - [x] attrz-20.2.0
     - [x] pluggy-0.13.1
@@ -12,5 +13,5 @@
     - [x] py-1.9.0
     - [x] toml-0.10.1 (new recipe)
     - [x] iniconfig-1.1.1 (new recipe)
-
+    - [ ] pyparsing-2.4.7 (new recipe)
 ...
