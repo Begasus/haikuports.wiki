@@ -1,5 +1,6 @@
 For a list of all variables and where to use them, check [Haikuporter Guidelines](https://github.com/haikuports/haikuports/wiki/HaikuPorter-Guidelines) and [Haikuporter Build-Recipes](https://github.com/haikuports/haikuports/wiki/HaikuPorter-BuildRecipes)
 
+## $portVersion
 For a non standard $portversion like this: `1.5.4~pl02` you need to adjust the `SOURCE_URI` and sometimes the `SOURCE_DIR`:
 
 	`SOURCE_URI="https://www.gnu.org/software/xorriso/xorriso-${portVersion/\~/.}.tar.gz"`
@@ -8,6 +9,7 @@ SOURCE_DIR = xorriso-1.5.4 then:
 
 	SOURCE_DIR="xorriso-${portVersion/\~pl02/}"
 
+## $commandBinDir and $commandSuffix
 On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to `$prefix/bin` 
 instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` too:
 
@@ -18,6 +20,11 @@ instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` too:
 		commandBinDir=$prefix/bin
 	fi
 
+	BUILD()
+		runConfigure --omit-dirs binDir ./configure \
+			--bindir=$commandBinDir
+
+## $libVersion and $libVersionCompat
 If libraries provide sonames declare them here and in `PROVIDES=""`:
 
 	libVersion="0.1.1"
@@ -55,7 +62,8 @@ In packages with multiple libraries and different sonames you could use a bit mo
 		lib:libudf$secondaryArchSuffix = $libudfVersionCompat
 		"
 
-If a package builds for both gcc2 and gcc8 you might want to skip the commands for `$secondaryArchSuffix`:
+## Skip command provided in both PRIMARY and SECONDARY ARCHITECTURE
+If a package builds for both gcc2 and gcc8 you might want to skip the commands for `SECONDARY_ARCHITECTURE=""`:
 
 	if [ -z "$secondaryArchSuffix" ]; then
 		PROVIDES="$PROVIDES
@@ -69,12 +77,20 @@ If a package builds for both gcc2 and gcc8 you might want to skip the commands f
 			"
 	fi
 
-This needs a variant in `BUILD()` too:
+Also needs adjusting in INSTALL():
 
-	if [ -n "$secondaryArchSuffix" ]; then
-		rm -rf "$documentationDir" "$binDir"
-	fi
+	INSTALL()
+		if [ -z "$secondaryArchSuffix" ]; then
+			packageEntries tools \
+				"$commandBinDir"
+		fi
 
+
+		if [ -n "$secondaryArchSuffix" ]; then
+			rm -rf "$documentationDir" "$binDir"
+		fi
+
+## Tools sub package PROVIDES_TOOLS=""
 Sometimes you want the tools (commands in a subpackage, use `$commandSuffix` or `$secondaryArchSuffix` as needed:
 
 	if [ -z "$secondaryArchSuffix" ]; the
@@ -87,6 +103,12 @@ Sometimes you want the tools (commands in a subpackage, use `$commandSuffix` or 
 			"
 	fi
 
+Also needs adjustment in INSTALL(), use `$commandBinDir` or `$binDir` where needed
+
+		packageEntries tools \
+				"$commandBinDir"
+
+## defineDebugInfoPackage
 Check in Terminal with `readelf -S $libname | grep debug` for debug info
 If they are provided move them into a debug package:
 
@@ -98,12 +120,7 @@ If they are provided move them into a debug package:
 		$libDir/libde265.so.$libVersion \
 		"$(getPackagePrefix tools)"/bin/acceleration_speed \
 
-This is needed as stated above if packages can't be build with gcc2 (`on x86_gcc2`):
-
-	BUILD()
-		runConfigure --omit-dirs binDir ./configure \
-			--bindir=$commandBinDir
-
+## fixPkgconfig
 Sometimes `fixPkgconfig` alters the paths for the `pkgconfig` files, this is a fix for those:
 
 	INSTALL()
@@ -116,7 +133,3 @@ Sometimes `fixPkgconfig` alters the paths for the `pkgconfig` files, this is a f
 				$prefix/$relativeDevelopLibDir/pkgconfig/sunpinyin-2.0.pc
 		fi
 
-		if [ -z "$secondaryArchSuffix" ]; then
-			packageEntries tools \
-				"$commandBinDir"
-		fi
