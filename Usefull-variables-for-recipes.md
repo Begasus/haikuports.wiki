@@ -1,13 +1,13 @@
-For a non standard $portversion like this: 1.5.4~pl02:
+For a non standard $portversion like this: `1.5.4~pl02` you need to adjust the `SOURCE_URI` and sometimes the `SOURCE_DIR`:
 
 	`SOURCE_URI="https://www.gnu.org/software/xorriso/xorriso-${portVersion/\~/.}.tar.gz"`
 
-Source dir = xorriso-1.5.4
+SOURCE_DIR = xorriso-1.5.4 then:
 
 	`SOURCE_DIR="xorriso-${portVersion/\~pl02/}"`
 
-On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to $prefix/bin 
-instead of $binDir ($prefix/bin/x86) needs the adjustment in BUILD() too:
+On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to `$prefix/bin` 
+instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` too:
 
 	commandBinDir=$binDir
 	commandSuffix=$secondaryArchSuffix
@@ -16,10 +16,17 @@ instead of $binDir ($prefix/bin/x86) needs the adjustment in BUILD() too:
 		commandBinDir=$prefix/bin
 	fi
 
-If libraries provide sonames declare them here and in PROVIDES="":
+If libraries provide sonames declare them here and in `PROVIDES=""`:
 
 	libVersion="0.1.1"
 	libVersionCompat="$libVersion compat >= ${libVersion%%.*}"
+
+	PROVIDES="
+		fribidi$secondaryArchSuffix = $portVersion
+		lib:libfribidi$secondaryArchSuffix = $libVersionCompat
+		"
+
+Sometimes you want the tools (commands in a subpackage, use `$commandSuffix` or `$secondaryArchSuffix` as needed:
 
 	if [ -z "$secondaryArchSuffix" ]; the
 		PROVIDES_tools="
@@ -31,7 +38,7 @@ If libraries provide sonames declare them here and in PROVIDES="":
 			"
 	fi
 
-Check in Terminal with "readelf -S $libname | grep debug" for debug info
+Check in Terminal with `readelf -S $libname | grep debug` for debug info
 If they are provided move them into a debug package:
 
 	defineDebugInfoPackage roaraudio$secondaryArchSuffix \
@@ -42,13 +49,13 @@ If they are provided move them into a debug package:
 		$libDir/libde265.so.$libVersion \
 		"$(getPackagePrefix tools)"/bin/acceleration_speed \
 
-This is needed as stated above if packages can't be build with gcc2 (on x86_gcc2):
+This is needed as stated above if packages can't be build with gcc2 (`on x86_gcc2`):
 
 	BUILD()
 		runConfigure --omit-dirs binDir ./configure \
 			--bindir=$commandBinDir
 
-Sometimes fixPkgconfig alters the paths for the pkgconfig files, this is a fix for those:
+Sometimes `fixPkgconfig` alters the paths for the `pkgconfig` files, this is a fix for those:
 
 	INSTALL()
 		# fixPkgconfig
