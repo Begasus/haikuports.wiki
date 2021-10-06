@@ -1,4 +1,4 @@
-
+For a list of all variables and where to use them, check [Haikuporter Guidelines](https://github.com/haikuports/haikuports/wiki/HaikuPorter-Guidelines) and [Haikuporter Build-Recipes](https://github.com/haikuports/haikuports/wiki/HaikuPorter-BuildRecipes)
 
 For a non standard $portversion like this: `1.5.4~pl02` you need to adjust the `SOURCE_URI` and sometimes the `SOURCE_DIR`:
 
