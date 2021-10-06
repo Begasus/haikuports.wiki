@@ -8,3 +8,6 @@
 
 ## Useful git commands:
 * [Using git commands](https://github.com/Begasus/haikuports/wiki/Using-git-commands)
+
+## Useful recipe variables:
+* [Usefule recipe variables](https://github.com/Begasus/haikuports/wiki/Usefull-variables-for-recipes)
