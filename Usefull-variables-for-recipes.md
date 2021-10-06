@@ -1,10 +1,12 @@
+
+
 For a non standard $portversion like this: `1.5.4~pl02` you need to adjust the `SOURCE_URI` and sometimes the `SOURCE_DIR`:
 
 	`SOURCE_URI="https://www.gnu.org/software/xorriso/xorriso-${portVersion/\~/.}.tar.gz"`
 
 SOURCE_DIR = xorriso-1.5.4 then:
 
-	`SOURCE_DIR="xorriso-${portVersion/\~pl02/}"`
+	SOURCE_DIR="xorriso-${portVersion/\~pl02/}"
 
 On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to `$prefix/bin` 
 instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` too:
@@ -25,6 +27,53 @@ If libraries provide sonames declare them here and in `PROVIDES=""`:
 		fribidi$secondaryArchSuffix = $portVersion
 		lib:libfribidi$secondaryArchSuffix = $libVersionCompat
 		"
+
+In packages with multiple libraries and different sonames you could use a bit more complex variant:
+
+	libcdioLibs="
+		libcdio
+		libcdioxx
+		libiso9660
+		libiso9660xx
+		libudf
+		"
+	libcdioVersion=18.0.0
+	libcdioxxVersion=1.0.0
+	libiso9660Version=11.0.0
+	libiso9660xxVersion=0.0.0
+	libudfVersion=0.0.0
+	for i in lib $libcdioLibs; do
+		eval "${i}VersionCompat=\"\$${i}Version compat >= \${${i}Version%%.*}\""
+	done
+
+	PROVIDES="
+		libcdio$secondaryArchSuffix = $portVersion
+		lib:libcdio$secondaryArchSuffix = $libcdioVersionCompat
+		lib:libcdio++$secondaryArchSuffix = $libcdioxxVersionCompat
+		lib:libiso9660$secondaryArchSuffix = $libiso9660VersionCompat
+		lib:libiso9660++$secondaryArchSuffix = $libiso9660xxVersionCompat
+		lib:libudf$secondaryArchSuffix = $libudfVersionCompat
+		"
+
+If a package builds for both gcc2 and gcc8 you might want to skip the commands for `$secondaryArchSuffix`:
+
+	if [ -z "$secondaryArchSuffix" ]; then
+		PROVIDES="$PROVIDES
+			cmd:cdda_player = $portVersion
+			cmd:cd_drive = $portVersion
+			cmd:cd_info = $portVersion
+			cmd:cd_read = $portVersion
+			cmd:iso_info = $portVersion
+			cmd:iso_read = $portVersion
+			cmd:mmc_tool = $portVersion
+			"
+	fi
+
+This needs a variant in `BUILD()` too:
+
+	if [ -n "$secondaryArchSuffix" ]; then
+		rm -rf "$documentationDir" "$binDir"
+	fi
 
 Sometimes you want the tools (commands in a subpackage, use `$commandSuffix` or `$secondaryArchSuffix` as needed:
 
