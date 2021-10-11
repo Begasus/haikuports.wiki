@@ -133,3 +133,7 @@ Sometimes `fixPkgconfig` alters the paths for the `pkgconfig` files, this is a f
 				$prefix/$relativeDevelopLibDir/pkgconfig/sunpinyin-2.0.pc
 		fi
 
+## Remove multiple libtool files in one go in INSTALL()
+
+	find "$libDir" -name '*.la' -delete
+
