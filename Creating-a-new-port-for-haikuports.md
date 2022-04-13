@@ -22,7 +22,7 @@ To switch back to gcc2 just exit:
 
 ## Configure steps
 Check in the source if there is a `configure` script, if not and a `configure.ac` or `configure.in` script is included first run:
-* `autoreconf -vfi` (this will create the `configure` script and adjusts the `makefile.am` or similar files to use the correct information)
+* `autoreconf -vfi` (this will create the `configure` script)
 
 If there is a configure script (or has just been created with the previous command) then run:
 * `configure --prefix=/boot/home/destdir` (will run the checks on dependencies - headers, libraries ...)
