@@ -13,4 +13,4 @@
 * [Usefule recipe variables](https://github.com/Begasus/haikuports/wiki/Usefull-variables-for-recipes)
 
 ## Check python packages
-[Check python packages](https://github.com/Begasus/haikuports/wiki/Check-python-packages)
+* [Check python packages](https://github.com/Begasus/haikuports/wiki/Check-python-packages)
