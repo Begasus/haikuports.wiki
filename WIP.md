@@ -8,4 +8,5 @@ Recipes deppending on proj:
 
 -[ ] gdal-revbump (needed by opencv, update proj version in the recipe, `touch config.rpath` needed in BUILD), new version around = 3.4.2
  (fixes config.rpath missing, upstream moved also to cmake)
+
 -[ ] gdal302
