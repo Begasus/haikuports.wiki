@@ -2,7 +2,7 @@
 
 Recipes deppending on proj:
 
--[ ] libgeotiff-revbump (needed by gdal(302), update proj version in the recipe), new version around = 1.7.1
+-[ ] libgeotiff-revbump (needed by gdal(302), update proj version in the recipe, `touch config.rpath` needed in BUILD), new version around = 1.7.1
 
 -[ ] xygrib
 
