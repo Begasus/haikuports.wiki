@@ -1,4 +1,4 @@
-## Bump sci-libs/proj to 9.0.0
+## Bump sci-libs/proj to 9.0.0 (changes merged)
 
 Recipes deppending on proj:
 
