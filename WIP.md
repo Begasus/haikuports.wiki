@@ -1,12 +1,12 @@
-## Bump proj to 9.0.0
+## Bump sci-libs/proj to 9.0.0
 
 Recipes deppending on proj:
 
--[x] libgeotiff-revbump (needed by gdal(302), update proj version in the recipe), new version around = 1.7.1
+-[x] sci-libs/libgeotiff-revbump (needed by gdal(302), update proj version in the recipe), new version around = 1.7.1
 
--[ ] xygrib
+-[x] xygrib-revbump, needs patches for new proj version)
 
--[x] gdal-revbump (needed by opencv, update proj version in the recipe, `touch config.rpath` needed in BUILD), new version around = 3.4.2
+-[x] sci-libs/gdal-revbump (needed by opencv, update proj version in the recipe, `touch config.rpath` needed in BUILD), new version around = 3.4.2
  (fixes config.rpath missing, upstream moved also to cmake)
 
--[ ] gdal302
+-[ ] sci-libs/gdal302
