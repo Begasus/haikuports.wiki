@@ -1,3 +1,7 @@
+## Check if codblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009
+
+## Bump xpdf (look to see if a library can be build)
+
 ## Bump sci-libs/proj to 9.0.0 (changes merged)
 
 Recipes deppending on proj:
@@ -10,5 +14,3 @@ Recipes deppending on proj:
  (fixes config.rpath missing, upstream moved also to cmake)
 
 -[ ] sci-libs/gdal302
-
-## Bump xpdf (look to see if a library can be build)
