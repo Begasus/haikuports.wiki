@@ -1,6 +1,6 @@
-## Check if codblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009
+## Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009
 
-## Bump xpdf (look to see if a library can be build)
+## Bump app-text/xpdf (look to see if a library can be build)
 
 ## Bump sci-libs/proj to 9.0.0 (changes merged)
 
