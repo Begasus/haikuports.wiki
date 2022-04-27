@@ -1,8 +1,8 @@
 ## Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009
 
-## Bump app-text/xpdf (look to see if a library can be build)
+# Bump app-text/xpdf (look to see if a library can be build), version bump merged, shared libraries build are the ones that are linked in statically if doing a regular build
 
-## Bump sci-libs/proj to 9.0.0 (changes merged)
+# Bump sci-libs/proj to 9.0.0 (changes merged)
 
 Recipes deppending on proj:
 
