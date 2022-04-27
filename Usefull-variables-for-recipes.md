@@ -9,6 +9,15 @@ SOURCE_DIR = xorriso-1.5.4 then:
 
 	SOURCE_DIR="xorriso-${portVersion/\~pl02/}"
 
+A bit more complex for slunkcrypt-2022_04_24.recipe, we need to change the `_` to `-` in the recipe, the archive doesn't provide a top-levell directory so we need to leave SOURCE_DIR empty:
+
+	gitLabDir="da63740f538e552708ae712bcc157142"
+	SLUNKCRYPT_VERSION=`echo $portVersion | sed 's/\_/-/g'`
+	SOURCE_URI="$HOMEPAGE/uploads/$gitLabDir/slunkcrypt.$SLUNKCRYPT_VERSION.source.tar.gz"
+	CHECKSUM_SHA256="599be4f4a6767992731a671d534fdaa74919dc8c83a8204b0f92439b90f7b658"
+	SOURCE_DIR=""
+
+
 ## $commandBinDir and $commandSuffix
 On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to `$prefix/bin` 
 instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` too:
