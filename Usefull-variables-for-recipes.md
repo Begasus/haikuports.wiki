@@ -9,7 +9,7 @@ SOURCE_DIR = xorriso-1.5.4 then:
 
 	SOURCE_DIR="xorriso-${portVersion/\~pl02/}"
 
-A bit more complex for slunkcrypt-2022_04_24.recipe, we need to change the `_` to `-` in the recipe, the archive doesn't provide a top-levell directory so we need to leave SOURCE_DIR empty, `gitLabDir` and `SLUNKCRYPT` are custom variables:
+A bit more complex for slunkcrypt-2022_04_24.recipe, we need to change the `_` to `-` in the recipe, the archive doesn't provide a top-levell directory so we need to leave SOURCE_DIR empty, `gitLabDir` and `SLUNKCRYPT_VERSION` are custom variables:
 
 	gitLabDir="da63740f538e552708ae712bcc157142"
 	SLUNKCRYPT_VERSION=`echo $portVersion | sed 's/\_/-/g'`
