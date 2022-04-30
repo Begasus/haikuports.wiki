@@ -129,6 +129,27 @@ If they are provided move them into a debug package:
 		$libDir/libde265.so.$libVersion \
 		"$(getPackagePrefix tools)"/bin/acceleration_speed \
 
+
+## Add pkgconfig file
+Sometimes ports don't provide `pkgconfig` files, these can be added to the `INSTALL()` part:
+
+```
+# Add pkgconfig file
+mkdir -p $developLibDir/pkgconfig
+cat > $developLibDir/pkgconfig/libargon2.pc << EOF
+bindir=$prefix/bin
+exec_prefix=$prefix
+libdir=$libDir
+includedir=$includeDir
+
+Name: libargon2
+Description: $SUMMARY
+Version: $portVersion
+Libs: -L$developLibDir -largon2
+Cflags: -I$includeDir
+EOF
+```
+
 ## fixPkgconfig
 Sometimes `fixPkgconfig` alters the paths for the `pkgconfig` files, this is a fix for those:
 
