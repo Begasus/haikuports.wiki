@@ -39,6 +39,8 @@ If there is a configure script (or has just been created with the previous comma
 
 * `configure --help` (shows you optional settings to pass to configure)
 
+* Sometimes a dependency won't be found although that is installed, if configure doesn't seem to find it, read the `config.log` for eventual missing dependencies listed in there. For instance I had proj recipe bumped earlier, checking up on libgeotiff config.log showed me it didn't find curl and sqlite3 (both dependencies for proj)
+
 Once all dependencies have been fulfilled:
 * `make`
 
