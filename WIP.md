@@ -1,6 +1,8 @@
-## Bump sci-libs/libgeotiff to version 1.7.1
+## Bump sci-libs/geos to version 3.10.2, adding commandBinDir, build switched to cmake, add tools package
 
 ## Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
+
+### Bump sci-libs/libgeotiff to version 1.7.1 (changes merged, in the process added tools package, fixed testing, made some changes to sci-libs/proj
 
 ### Bump app-text/xpdf (look to see if a library can be build), version bump merged, shared libraries build are the ones that are linked in statically if doing a regular build (bump merged without shared libraries)
 
