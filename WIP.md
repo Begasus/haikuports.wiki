@@ -1,3 +1,20 @@
+### Bump dev-libs/protobuf to version 3.20.1
+```
+Recipes depending on protobuf
+- [x] dev-qt/qtpbfimageplugin (requires protobuf24)
+- [x] net-misc/mosh (requires protobuf24)
+- [x] media-gfx/curaengine (requires protobuf24)
+- [ ] media-libs/tw_owt (broken on 32bit?)
+- [ ] games-simulation/raceintospace (revbump)
+- [ ] net-p2p/hefur (untested on 32bit, revbump/enable?)
+- [x] app-i18n/mozc (requires protobuf24)
+- [ ] dev-util/bear (disabled on 32bit, revbump?)
+- [ ] dev-lib/caffe (disabled on 32bit, revbump?)
+- [ ] media-sound/strawberry (revbump)
+- [ ] net-libs/grpc (broken on 32bit for not finding libabsl_cord
+- [x] media-sound/clementine (requires protobuf24)
+```
+
 ### Bump sci-libs/geos to version 3.10.2, adding commandBinDir, build switched to cmake, add tools package
 
 ### Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
