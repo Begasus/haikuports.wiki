@@ -1,17 +1,17 @@
 ### Bump dev-libs/protobuf to version 3.20.1
 ```
 Recipes depending on protobuf
-- [x] dev-qt/qtpbfimageplugin (requires protobuf24)
+- [x] dev-qt/qtpbfimageplugin (requires protobuf24) (new version 2.3 around)
 - [x] net-misc/mosh (requires protobuf24)
 - [x] media-gfx/curaengine (requires protobuf24)
 - [ ] media-libs/tw_owt (broken on 32bit?)
 - [ ] games-simulation/raceintospace (revbump)
-- [ ] net-p2p/hefur (untested on 32bit, revbump/enable?)
+- [ ] net-p2p/hefur (untested on 32bit, revbump/enable?) (new version 1.0 around, patches upstreamed)
 - [x] app-i18n/mozc (requires protobuf24)
-- [ ] dev-util/bear (disabled on 32bit, revbump?)
+- [ ] dev-util/bear (disabled on 32bit, revbump?) (new version 3.0.19 around)
 - [ ] dev-lib/caffe (disabled on 32bit, revbump?)
-- [ ] media-sound/strawberry (revbump)
-- [ ] net-libs/grpc (broken on 32bit for not finding libabsl_cord
+- [ ] media-sound/strawberry (revbump) (new version 1.0.4 around)
+- [ ] net-libs/grpc (broken on 32bit for not finding libabsl_cord) (new version 1.45.2 around)
 - [x] media-sound/clementine (requires protobuf24)
 ```
 
