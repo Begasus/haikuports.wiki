@@ -1,3 +1,5 @@
+### bump media-sound/strawberry to 1.0.4 (using Qt6)
+
 * Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
 
 * `Merged` bump net-p2p/hefur to version 1.1~git (git checkout)
@@ -16,8 +18,8 @@ Recipes depending on protobuf
 - [x] app-i18n/mozc (requires protobuf24)
 - [x] dev-util/bear (disabled on 32bit, revbump?) (`new version 3.0.19 around`)
 - [x] dev-lib/caffe (disabled on 32bit, revbump?)
-- [x] media-sound/strawberry (revbump) (`new version 1.0.4 around`)
-- [x] net-libs/grpc (broken on 32bit for not finding libabsl_cord) (`new version 1.45.2 around`)
+- [x] media-sound/strawberry (OK)
+- [x] net-libs/grpc (broken on 32bit) (`new version 1.45.2 around`)
 - [x] media-sound/clementine (requires protobuf24)
 ```
 
