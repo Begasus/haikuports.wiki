@@ -12,7 +12,7 @@ Recipes depending on protobuf
 - [x] media-gfx/curaengine (requires protobuf24)
 - [x] media-libs/tw_owt (OK)
 - [x] games-simulation/raceintospace (OK)
-- [x] net-p2p/hefur (untested on 32bit, revbump/enable?) (`new version 1.0 around`, patches upstreamed)
+- [x] net-p2p/hefur (OK)
 - [x] app-i18n/mozc (requires protobuf24)
 - [x] dev-util/bear (disabled on 32bit, revbump?) (`new version 3.0.19 around`)
 - [x] dev-lib/caffe (disabled on 32bit, revbump?)
