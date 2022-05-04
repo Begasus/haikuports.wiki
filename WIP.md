@@ -1,4 +1,6 @@
-### Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
+### bump net-p2p/hefur to version 1.1~git (git checkout)
+
+* Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
 
 * `Merged` Bump sci-libs/geos to version 3.10.2, adding commandBinDir, build switched to cmake, add tools package
 
@@ -8,8 +10,8 @@ Recipes depending on protobuf
 - [x] dev-qt/qtpbfimageplugin (requires protobuf24) (`new version 2.3 around`)
 - [x] net-misc/mosh (requires protobuf24)
 - [x] media-gfx/curaengine (requires protobuf24)
-- [x] media-libs/tw_owt (`broken on 32bit?`)
-- [x] games-simulation/raceintospace (revbump)
+- [x] media-libs/tw_owt (OK)
+- [x] games-simulation/raceintospace (OK)
 - [x] net-p2p/hefur (untested on 32bit, revbump/enable?) (`new version 1.0 around`, patches upstreamed)
 - [x] app-i18n/mozc (requires protobuf24)
 - [x] dev-util/bear (disabled on 32bit, revbump?) (`new version 3.0.19 around`)
