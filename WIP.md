@@ -1,34 +1,34 @@
-### Bump dev-libs/protobuf to version 3.20.1
+### Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
+
+* `Merged` Bump sci-libs/geos to version 3.10.2, adding commandBinDir, build switched to cmake, add tools package
+
+* `Merged` Bump dev-libs/protobuf to version 3.20.1
 ```
 Recipes depending on protobuf
-- [x] dev-qt/qtpbfimageplugin (requires protobuf24) (new version 2.3 around)
+- [x] dev-qt/qtpbfimageplugin (requires protobuf24) (`new version 2.3 around`)
 - [x] net-misc/mosh (requires protobuf24)
 - [x] media-gfx/curaengine (requires protobuf24)
-- [ ] media-libs/tw_owt (broken on 32bit?)
-- [ ] games-simulation/raceintospace (revbump)
-- [ ] net-p2p/hefur (untested on 32bit, revbump/enable?) (new version 1.0 around, patches upstreamed)
+- [x] media-libs/tw_owt (`broken on 32bit?`)
+- [x] games-simulation/raceintospace (revbump)
+- [x] net-p2p/hefur (untested on 32bit, revbump/enable?) (`new version 1.0 around`, patches upstreamed)
 - [x] app-i18n/mozc (requires protobuf24)
-- [ ] dev-util/bear (disabled on 32bit, revbump?) (new version 3.0.19 around)
-- [ ] dev-lib/caffe (disabled on 32bit, revbump?)
-- [ ] media-sound/strawberry (revbump) (new version 1.0.4 around)
-- [ ] net-libs/grpc (broken on 32bit for not finding libabsl_cord) (new version 1.45.2 around)
+- [x] dev-util/bear (disabled on 32bit, revbump?) (`new version 3.0.19 around`)
+- [x] dev-lib/caffe (disabled on 32bit, revbump?)
+- [x] media-sound/strawberry (revbump) (`new version 1.0.4 around`)
+- [x] net-libs/grpc (broken on 32bit for not finding libabsl_cord) (`new version 1.45.2 around`)
 - [x] media-sound/clementine (requires protobuf24)
 ```
 
-### Bump sci-libs/geos to version 3.10.2, adding commandBinDir, build switched to cmake, add tools package
+* `Merged` Bump sci-libs/libgeotiff to version 1.7.1 (in the process added tools package, fixed testing, made some changes to sci-libs/proj
 
-### Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
+* `Merged` Bump app-text/xpdf (look to see if a library can be build), version bump merged, shared libraries build are the ones that are linked in statically if doing a regular build (bump merged without shared libraries)
 
-`Merged` Bump sci-libs/libgeotiff to version 1.7.1 (in the process added tools package, fixed testing, made some changes to sci-libs/proj
-
-`Merged` Bump app-text/xpdf (look to see if a library can be build), version bump merged, shared libraries build are the ones that are linked in statically if doing a regular build (bump merged without shared libraries)
-
-`Merged` Bump sci-libs/proj to 9.0.0
+* `Merged` Bump sci-libs/proj to 9.0.0
 ```
 Recipes deppending on proj:
--[x] sci-libs/libgeotiff-revbump (needed by gdal(302), update proj version in the recipe), new version around = 1.7.1
+-[x] sci-libs/libgeotiff-revbump (needed by gdal(302), update proj version in the recipe)
 -[x] xygrib-revbump, needs patches for new proj version)
--[x] sci-libs/gdal-revbump (needed by opencv, update proj version in the recipe, `touch config.rpath` needed in BUILD), new version around = 3.4.2
+-[x] sci-libs/gdal-revbump (needed by opencv, update proj version in the recipe, `touch config.rpath` needed in BUILD)
  (fixes config.rpath missing, upstream moved also to cmake)
 -[ ] sci-libs/gdal302 (deprecated)
 ```
