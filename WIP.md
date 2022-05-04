@@ -1,6 +1,6 @@
-### bump net-p2p/hefur to version 1.1~git (git checkout)
-
 * Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
+
+* `Merged` bump net-p2p/hefur to version 1.1~git (git checkout)
 
 * `Merged` Bump sci-libs/geos to version 3.10.2, adding commandBinDir, build switched to cmake, add tools package
 
