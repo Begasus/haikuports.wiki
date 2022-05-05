@@ -32,6 +32,12 @@ instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` too:
 	BUILD()
 		runConfigure --omit-dirs binDir ./configure \
 			--bindir=$commandBinDir
+for cmake:
+
+	BUILD()
+		cmake -B build -S . \
+		$cmakeDirArgs \
+		-DCMAKE_INSTALL_BINDIR=$commandBinDir
 
 ## $libVersion and $libVersionCompat
 If libraries provide sonames declare them here and in `PROVIDES=""`:
