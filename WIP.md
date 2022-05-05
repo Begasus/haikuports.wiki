@@ -1,4 +1,12 @@
-### Enable dev-libs/caffe for 32bit (`Merged` had to enable 32bit build for dev-cpp/gflags)
+### Check if dev-util/bear can be build (32bit)
+
+### Check if net-libs/grpc can be build (32bit)
+```
+Recipes depending on grpc
+- [ ] dev-util/bear
+```
+
+### Enable dev-libs/caffe for 32bit (needs patches for opencv and protobuf) (`Merged` had to enable 32bit build for dev-cpp/gflags)
 
 * Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
 
