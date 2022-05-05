@@ -1,6 +1,8 @@
-### bump media-sound/strawberry to 1.0.4 (using Qt6)
+### Enable dev-libs/caffe for 32bit (`Merged` had to enable 32bit build for dev-cpp/gflags)
 
 * Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
+
+* `Merged` bump media-sound/strawberry to 1.0.4 (using Qt6)
 
 * `Merged` bump net-p2p/hefur to version 1.1~git (git checkout)
 
