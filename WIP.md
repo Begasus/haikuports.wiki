@@ -1,12 +1,18 @@
-### Check if dev-util/bear can be build (32bit)
+### Update dev-util/cutter to version 2.0.5
 
-### Check if net-libs/grpc can be build (32bit)
+### Update dev-util/rizin to version 0.3.4
+
+* `Merged` dev-libs/tree-sitter (fix for version 0.20.6)
+
+* Check if dev-util/bear can be build (32bit, missing net-libs/grpc (see below))
+
+* Check if net-libs/grpc can be build (32bit, build broken, issue created at: https://github.com/haikuports/haikuports/issues/6518)
 ```
 Recipes depending on grpc
 - [ ] dev-util/bear
 ```
 
-### Enable dev-libs/caffe for 32bit (needs patches for opencv and protobuf) (`Merged` had to enable 32bit build for dev-cpp/gflags)
+* `Merged` Enable dev-libs/caffe for 32bit (needs patches for opencv and protobuf) (`Merged` had to enable 32bit build for dev-cpp/gflags)
 
 * Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
 
