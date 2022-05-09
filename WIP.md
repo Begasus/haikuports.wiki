@@ -1,24 +1,26 @@
-### Update dev-util/cutter to version 2.0.5
+### Bump dev-util/cutter to version 2.0.5
 
-### Update dev-util/rizin to version 0.3.4
+### Bump dev-util/rizin to version 0.3.4
+
+* `Merged` Bump net-misc/gerbera to version 1.11.0
 
 * `Merged` dev-libs/tree-sitter (fix for version 0.20.6)
 
-* Check if dev-util/bear can be build (32bit, missing net-libs/grpc (see below))
-
-* Check if net-libs/grpc can be build (32bit, build broken, issue created at: https://github.com/haikuports/haikuports/issues/6518)
+```diff
+- Check if dev-util/bear can be build (32bit, missing net-libs/grpc (see below))
 ```
-Recipes depending on grpc
-- [ ] dev-util/bear
+
+```diff
+- Check if net-libs/grpc can be build (32bit, build broken, issue created at: https://github.com/haikuports/haikuports/issues/6518)
 ```
 
 * `Merged` Enable dev-libs/caffe for 32bit (needs patches for opencv and protobuf) (`Merged` had to enable 32bit build for dev-cpp/gflags)
 
 * Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
 
-* `Merged` bump media-sound/strawberry to 1.0.4 (using Qt6)
+* `Merged` Bump media-sound/strawberry to version 1.0.4 (using Qt6)
 
-* `Merged` bump net-p2p/hefur to version 1.1~git (git checkout)
+* `Merged` Bump net-p2p/hefur to version 1.1~git (git checkout)
 
 * `Merged` Bump sci-libs/geos to version 3.10.2, adding commandBinDir, build switched to cmake, add tools package
 
@@ -41,9 +43,9 @@ Recipes depending on protobuf
 
 * `Merged` Bump sci-libs/libgeotiff to version 1.7.1 (in the process added tools package, fixed testing, made some changes to sci-libs/proj
 
-* `Merged` Bump app-text/xpdf (look to see if a library can be build), version bump merged, shared libraries build are the ones that are linked in statically if doing a regular build (bump merged without shared libraries)
+* `Merged` Bump app-text/xpdf to version 4.04 (look to see if a library can be build), version bump merged, shared libraries build are the ones that are linked in statically if doing a regular build (bump merged without shared libraries)
 
-* `Merged` Bump sci-libs/proj to 9.0.0
+* `Merged` Bump sci-libs/proj to version 9.0.0
 ```
 Recipes deppending on proj:
 -[x] sci-libs/libgeotiff-revbump (needed by gdal(302), update proj version in the recipe)
