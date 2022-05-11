@@ -173,3 +173,19 @@ Sometimes `fixPkgconfig` alters the paths for the `pkgconfig` files, this is a f
 
 	find "$libDir" -name '*.la' -delete
 
+## Post-install script
+If you need to do some post install actions you can do this in a post-install script that will be executed when the package is installed
+
+	ADDITIONAL_FILES="fontconfig-reload-cache.sh"
+
+	POST_INSTALL_SCRIPTS="$relativePostInstallDir/fontconfig-reload-cache.sh"
+
+	mkdir -p $postInstallDir
+	cp -f $portDir/additional-files/fontconfig-reload-cache.sh $postInstallDir
+
+In the script you can do a check if fc-cache is available and if so reload the fontconfig's chache:
+
+
+	#!sh
+
+	command -v fc-cache && fc-cache -f
