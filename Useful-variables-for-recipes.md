@@ -183,8 +183,7 @@ If you need to do some post install actions you can do this in a post-install sc
 	mkdir -p $postInstallDir
 	cp -f $portDir/additional-files/fontconfig-reload-cache.sh $postInstallDir
 
-In the script you can do a check if fc-cache is available and if so reload the fontconfig's chache:
-
+In the script you can do a check if fc-cache is available and if so reload the fontconfig's chache (save this file as `fontconfig-reload-cache.sh` in additional-files):
 
 	#!sh
 
