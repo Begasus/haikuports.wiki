@@ -188,3 +188,9 @@ In the script you can do a check if fc-cache is available and if so reload the f
 	#!sh
 
 	command -v fc-cache && fc-cache -f
+
+## finddir
+If you need to point to a certain path, check `finddir -l` for available paths:
+
+	$(finddir B_SYSTEM_DEVELOP_DIRECTORY)/lib$secondaryArchSubDir
+
