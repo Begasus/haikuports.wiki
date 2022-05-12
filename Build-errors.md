@@ -2,6 +2,8 @@
 
 ### fatal error: ft2build.h: No such file or directory
 
+* Solution 1: Some configure scripts still use `freetype-config` to search for freetype, while haikuports only provides `freetype.pc`. Look in the configure script for the freetype check, if it first checks freetype-config and then pkg-config, change order so `pkg-config is used first`.
+
 ### error: invalid conversion from 'uint32_t*' {aka 'unsigned int*'} to 'uint32*' {aka 'long unsigned int*'} [-fpermissive]
 
 <details>
@@ -25,4 +27,5 @@ geotiff.cpp:6541:20: error: invalid conversion from 'uint32_t*' {aka 'unsigned i
 In file included from gtiff.h:39,
                  from geotiff.cpp:31:
 </details>
+
 * Sollution? Add `export CXXFLAGS="-fpermissive"` before configure starts, on 32bit I had to pass `--with-unix-stdio-64=no` to configure
