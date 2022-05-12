@@ -1,5 +1,7 @@
 ## Keeping track on encountered build errors and suggestions found/made on PR's at haikuports:
 
+### fatal error: ft2build.h: No such file or directory
+
 ### error: invalid conversion from 'uint32_t*' {aka 'unsigned int*'} to 'uint32*' {aka 'long unsigned int*'} [-fpermissive]
 
 <details>
