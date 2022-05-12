@@ -2,7 +2,7 @@
 
 ### error: invalid conversion from 'uint32_t*' {aka 'unsigned int*'} to 'uint32*' {aka 'long unsigned int*'} [-fpermissive]
 
-```
+<details>
 g -iquote /sources/gdal-3.4.2/ogr -iquote /sources/gdal-3.4.2/ogr/ogrsf_frmts -iquote /sources/gdal-3.4.2/gnm -iquote /sources/gdal-3.4.2/apps -DHAVE_AVX_AT_COMPILE_TIME -DHAVE_SSSE3_AT_COMPILE_TIME -DHAVE_SSE_AT_COMPILE_TIME -g -O2 -Wall -Wextra -Winit-self -Wunused-parameter -Wformat -Werror=format-security -Wno-format-nonliteral -Wlogical-op -Wshadow -Wmissing-include-dirs -Werror=vla -Wdate-time -Wnull-dereference -Wduplicated-cond -Wextra-semi -Wfloat-conversion -Wmissing-declarations -Wnon-virtual-dtor -Woverloaded-virtual -fno-operator-names -Wzero-as-null-pointer-constant -Wsuggest-override -Wimplicit-fallthrough  -DGNM_ENABLED -iquote /sources/gdal-3.4.2/port -I/packages/netcdf_x86-4.7.2-2/.self/develop/headers/x86  -DGDAL_COMPILATION -c -o ../reader_pleiades.lo reader_pleiades.cpp
 geotiff.cpp: In member function 'virtual CPLErr GTiffRGBABand::IReadBlock(int, int, void*)':
 geotiff.cpp:6514:20: error: invalid conversion from 'uint32_t*' {aka 'unsigned int*'} to 'uint32*' {aka 'long unsigned int*'} [-fpermissive]
@@ -22,5 +22,5 @@ geotiff.cpp:6541:20: error: invalid conversion from 'uint32_t*' {aka 'unsigned i
       |                    uint32_t* {aka unsigned int*}
 In file included from gtiff.h:39,
                  from geotiff.cpp:31:
-```
+</details>
 * Sollution? Add `export CXXFLAGS="-fpermissive"` before configure starts, on 32bit I had to pass `--with-unix-stdio-64=no` to configure
