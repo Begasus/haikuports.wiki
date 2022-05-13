@@ -1,10 +1,10 @@
 * Check open PR's at haikuports (ongoing)
 
-### Check to update dev-lang/tcl and dev-lang/tk to version 8.6.12 (tk not using SDL2)
-
 ### Bump dev-util/cutter to version 2.0.5
 
 ### Bump dev-util/rizin to version 0.3.4
+
+* Check to update dev-lang/tcl and dev-lang/tk to version 8.6.12 (tk not using SDL2) tk-8.6.10 fixed for 32bit (tcl-8.6.10 updated)
 
 * Create a fontpackage media-fonts/orc version 0.2 to add a post-install script to reload fonts cache
 
