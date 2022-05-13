@@ -8,7 +8,7 @@
 
 * `Merged` Create a fontpackage media-fonts/orc version 0.2 to add a post-install script to reload fonts cache
 
-* `Merged` revbump haiku-apps/sanitize to build for 32bit
+* `Merged` revbump haiku-apps/sanitize to fix the build for 32bit
 
 * `Merged` Bump net-misc/gerbera to version 1.11.0
 
