@@ -1,5 +1,7 @@
 * Check open PR's at haikuports (ongoing)
 
+### Create recipe for app-backup/borg version 1.2.0 (PR created)
+
 ### Bump dev-util/cutter to version 2.0.5
 
 ### Bump dev-util/rizin to version 0.3.4
