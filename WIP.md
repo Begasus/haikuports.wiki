@@ -24,7 +24,9 @@
 - Check if net-libs/grpc can be build (32bit, build broken, issue created at: https://github.com/haikuports/haikuports/issues/6518)
 ```
 
-* `Merged` Enable dev-libs/caffe for 32bit (needs patches for opencv and protobuf) (`Merged` had to enable 32bit build for dev-cpp/gflags)
+* `Merged` Enable dev-libs/caffe for 32bit (needs patches for opencv and protobuf)
+
+* `Merged` enable 32bit build for dev-cpp/gflags
 
 * Check if codeblocks can be build with wxgtk: https://github.com/haikuports/haikuports/pull/5009 (no luck so far)
 
