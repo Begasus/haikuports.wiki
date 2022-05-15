@@ -1,5 +1,10 @@
 ## Keeping track on encountered build errors and suggestions found/made on PR's at haikuports:
 
+### Version mismatch on python recipe that uses setuptools_scm, add the next before the INSTALL() section
+```
+SETUPTOOLS_SCM_PRETEND_VERSION=$portVersion
+export SETUPTOOLS_SCM_PRETEND_VERSION
+```
 ### fatal error: ft2build.h: No such file or directory
 
 * Solution 1: Some configure scripts still use `freetype-config` to search for freetype, while haikuports only provides `freetype.pc`. Look in the configure script for the freetype check, if it first checks freetype-config and then pkg-config, change order so `pkg-config is used first`.
