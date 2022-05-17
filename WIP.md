@@ -1,5 +1,7 @@
 * Check open PR's at haikuports (ongoing)
 
+### Bump dev-vcs/git to version 2.36.2, switch to gcc11 on 32bit
+
 ### Check to update dev-lang/tcl to version 8.6.12 and dev-lang/tk fix for 32bit (tcl-8.6.10 updated) (PR created)
 
 * `Merged` Bump dev-util/cutter to version 2.0.5 (PR created)
