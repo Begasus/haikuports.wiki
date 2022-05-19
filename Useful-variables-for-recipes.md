@@ -168,6 +168,7 @@ Sometimes `fixPkgconfig` alters the paths for the `pkgconfig` files, this is a f
 			sed -i 's,\/headers,\/headers/sunpinyin-2.0,g' \
 				$prefix/$relativeDevelopLibDir/pkgconfig/sunpinyin-2.0.pc
 		fi
+Some more information on using sed: https://www.geeksforgeeks.org/sed-command-in-linux-unix-with-examples/
 
 ## Remove multiple libtool files in one go in INSTALL()
 
