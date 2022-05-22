@@ -1,10 +1,12 @@
 * Check open PR's at haikuports (ongoing)
 
-### Add Qt6 package to app-text/poppler
+### Add tk to dev-lang/python310 to have a working tkinter module
 
-### Bump dev-vcs/git to version 2.36.2, switch to gcc11 on 32bit (PR created)
+* `Merged` Add Qt6 package to app-text/poppler
 
-### Check to update dev-lang/tcl to version 8.6.12 and fix dev-lang/tk for 32bit (tcl-8.6.10 updated) (PR created)
+* `Merged` Bump dev-vcs/git to version 2.36.2, switch to gcc11 on 32bit (PR created)
+
+* `Merged` Check to update dev-lang/tcl to version 8.6.12 and fix dev-lang/tk for 32bit (tcl-8.6.10 updated) (PR created)
 
 * `Merged` Bump dev-util/cutter to version 2.0.5 (PR created)
 
