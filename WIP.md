@@ -1,6 +1,8 @@
 * Check open PR's at haikuports (ongoing)
 
-### Add tk to dev-lang/python310 to have a working tkinter module
+### Add tk to dev-lang/python to have a working tkinter module
+
+* `Merged` Add recipe for app-emulation/uxn
 
 * `Merged` Add Qt6 package to app-text/poppler
 
