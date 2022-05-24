@@ -1,5 +1,7 @@
 * Check open PR's at haikuports (ongoing)
 
+* `Merged` Bump dev-tcltk/expect to version 5.45.4
+
 * `Merged` Add tk to dev-lang/python to have a working tkinter module
 
 * `Merged` Add recipe for app-emulation/uxn
