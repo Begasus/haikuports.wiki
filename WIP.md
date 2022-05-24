@@ -1,5 +1,7 @@
 * Check open PR's at haikuports (ongoing)
 
+### Bump dev-libs/quazip1 to version 1.3 add Qt6 library
+
 * `Merged` Bump dev-tcltk/expect to version 5.45.4
 
 * `Merged` Add tk to dev-lang/python to have a working tkinter module
