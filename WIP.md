@@ -1,6 +1,12 @@
 * Check open PR's at haikuports (ongoing)
 
+### Bump media-libs/netpbm to version 10.98.2 (fix reference to libpng16)
+
+### Bump games-arcade/plee_the_bear to version 0.7.1 (fix reference to libpng16)
+
 ### Bump dev-libs/quazip1 to version 1.3 add Qt6 library
+
+* `Merged` bump app-office/texstudio to version 4.2.3
 
 * `Merged` Bump dev-tcltk/expect to version 5.45.4
 
