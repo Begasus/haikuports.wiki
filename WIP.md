@@ -4,9 +4,13 @@
 
 ### Bump games-arcade/plee_the_bear to version 0.7.1 (fix reference to libpng16)
 
-### Bump dev-libs/quazip1 to version 1.3 add Qt6 library
+### Bump dev-libs/quazip1 to version 1.3 add Qt6 library (revbump needed for app-office/texstudio)
 
-* Fix build for games-engines/openmw (fix reference to libpng16) ICE (broken)
+* `Merged` Create recipe for dev-tex/latex2html version 2022
+
+```diff
+- Fix build for games-engines/openmw (fix reference to libpng16) ICE (broken)
+```
 
 * `Merged` Bump media-libs/netpbm to version 10.98.2 (fix reference to libpng16)
 
