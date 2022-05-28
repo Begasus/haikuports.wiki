@@ -2,7 +2,7 @@
 
 ### dev-lang/lua* rename recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
 
-### Bump games-arcade/plee_the_bear to version 0.7.1 (fix reference to libpng16)
+* `Merged` games-arcade/plee_the_bear fix reference to libpng16
 
 * `Merged` Bump dev-libs/quazip1 to version 1.3 add Qt6 library (revbump needed for app-office/texstudio)
 
