@@ -1,5 +1,7 @@
 * Check open PR's at haikuports (ongoing)
 
+### keep track on upcoming release for tuxpaint and scummvm
+
 ### dev-lang/lua* rename recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
 
 * `Merged` games-arcade/plee_the_bear fix reference to libpng16
