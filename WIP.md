@@ -1,5 +1,9 @@
 * Check open PR's at haikuports (ongoing)
 
+### Check PR for cargo-c (bump to version 0.9.8)
+
+### Bump dev-libs/libgit2 to 1.4.3 (with upstream patch (awaiting merge PR by nielx))
+
 ### keep track on upcoming release for tuxpaint and scummvm
 
 ### dev-lang/lua* rename recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
