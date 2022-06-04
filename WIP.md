@@ -1,12 +1,14 @@
 * Check open PR's at haikuports (ongoing)
 
+### Create recipe for media-video/rav1e version 0.5.1
+
 ### Check PR for cargo-c (bump to version 0.9.8)
 
 ### Bump dev-libs/libgit2 to 1.4.3 (with upstream patch (awaiting merge PR by nielx))
 
-### keep track on upcoming release for tuxpaint and scummvm
+### Keep track on upcoming release for tuxpaint and scummvm
 
-### dev-lang/lua* rename recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
+### Rename dev-lang/lua* recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
 
 * `Merged` games-arcade/plee_the_bear fix reference to libpng16
 
