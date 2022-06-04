@@ -2,7 +2,7 @@
 
 ### Create recipe for media-video/rav1e version 0.5.1
 
-### Check PR for cargo-c (bump to version 0.9.8)
+### Check PR for cargo-c (bump to version 0.9.8) (add support for Haiku)
 
 ### Bump dev-libs/libgit2 to 1.4.3 (with upstream patch (awaiting merge PR by nielx))
 
