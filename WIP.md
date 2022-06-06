@@ -4,11 +4,11 @@
 
 ### Check PR for cargo-c (bump to version 0.9.8) (add support for Haiku)
 
-### Bump dev-libs/libgit2 to 1.4.3 (with upstream patch (awaiting merge PR by nielx))
-
 ### Keep track on upcoming release for tuxpaint and scummvm
 
 ### Rename dev-lang/lua* recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
+
+* `Merged` Bump dev-libs/libgit2 to 1.4.3 (with upstream patch (awaiting merge PR by nielx))
 
 * `Merged` games-arcade/plee_the_bear fix reference to libpng16
 
