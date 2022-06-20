@@ -4,9 +4,15 @@
 
 ### Check PR for cargo-c (bump to version 0.9.8) (add support for Haiku)
 
-### Keep track on upcoming release for tuxpaint and scummvm
+### Keep track on upcoming release for scummvm
 
 ### Rename dev-lang/lua* recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
+
+* Merged Bump media-gfx/TuxPaint to version 0.9.28
+
+* `Merged` Bump sys-devel/fpcupdeluxe to version 2.2.0-j
+
+* `Merged` Bump dev-qt/libqt5pas to version 1.2.10
 
 * `Merged` Bump dev-libs/libgit2 to 1.4.3 (with upstream patch (awaiting merge PR by nielx))
 
