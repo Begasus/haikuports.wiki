@@ -8,7 +8,7 @@
 
 * `Merged` Rename dev-lang/lua* recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
 
-* Merged Bump media-gfx/TuxPaint to version 0.9.28
+* `Merged` Bump media-gfx/TuxPaint to version 0.9.28
 
 * `Merged` Bump sys-devel/fpcupdeluxe to version 2.2.0-j
 
