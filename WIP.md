@@ -6,7 +6,7 @@
 
 ### Keep track on upcoming release for scummvm
 
-### Rename dev-lang/lua* recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
+* `Merged` Rename dev-lang/lua* recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
 
 * Merged Bump media-gfx/TuxPaint to version 0.9.28
 
