@@ -195,3 +195,4 @@ If you need to point to a certain path, check `finddir -l` for available paths:
 
 	$(finddir B_SYSTEM_DEVELOP_DIRECTORY)/lib$secondaryArchSubDir
 
+This points to `/boot/system/develop/lib/x86` (secondary architecture on 32bit)
