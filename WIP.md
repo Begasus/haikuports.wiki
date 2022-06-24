@@ -6,6 +6,10 @@
 
 ### Keep track on upcoming release for scummvm
 
+### Create recipe for dev-lua/tolua version 5.2.4
+
+### Create recipe for dev-games/surgescript version 0.5.5
+
 * `Merged` Check PR for cargo-c (bump to version 0.9.8) (add support for Haiku, patch send upstream and is merged)
 
 * `Merged` Rename dev-lang/lua* recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
