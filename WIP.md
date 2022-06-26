@@ -1,20 +1,22 @@
 * Check open PR's at haikuports (ongoing)
 
-### Create recipe for media-video/rav1e version 0.5.1
+### Create recipe for media-video/rav1e version 0.5.1 (PR created)
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
 ### Keep track on upcoming release for scummvm
 
-### Create recipe for dev-lua/tolua version 5.2.4
+* `Merged` Create recipe for dev-lua/tolua version 5.2.4
 
-### Create recipe for dev-games/surgescript version 0.5.5
+* `Merged` Create recipe for dev-games/surgescript version 0.5.5
 
 * `Merged` Check PR for cargo-c (bump to version 0.9.8) (add support for Haiku, patch send upstream and is merged)
 
 * `Merged` Rename dev-lang/lua* recipes (eg lua51 to lua5.1 etc) fix conflicts for lua5.3 and lua5.4 (PR created)
 
 * `Merged` Bump media-gfx/TuxPaint to version 0.9.28
+
+* `Merged` Bump media-gfx/tuxpaint-stamps to 2022-06-04
 
 * `Merged` Bump sys-devel/fpcupdeluxe to version 2.2.0-j
 
