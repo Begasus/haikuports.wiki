@@ -6,6 +6,10 @@
 
 ### Keep track on upcoming release for scummvm
 
+* Create recipe for media-libs/agar version 1.6.0
+
+* `Merged` Create recipe for def-python/python-distutils-extra version 2.47
+
 * `Merged` Create recipe for dev-lua/tolua version 5.2.4
 
 * `Merged` Create recipe for dev-games/surgescript version 0.5.5
