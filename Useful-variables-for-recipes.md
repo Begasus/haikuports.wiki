@@ -108,20 +108,18 @@ Also needs adjusting in INSTALL():
 ## Tools sub package PROVIDES_TOOLS=""
 Sometimes you want the tools (commands in a subpackage, use `$commandSuffix` or `$secondaryArchSuffix` as needed:
 
-	if [ -z "$secondaryArchSuffix" ]; the
-		PROVIDES_tools="
-			fribidi${secondaryArchSuffix}_tools = $portVersion
-			cmd:fribidi$commandSuffix = $portVersion
-			"
-		REQUIRES_tools="
-			fribidi$secondaryArchSuffix == $portVersion base
-			"
-	fi
+	PROVIDES_tools="
+		fribidi${secondaryArchSuffix}_tools = $portVersion
+		cmd:fribidi$commandSuffix = $portVersion
+		"
+	REQUIRES_tools="
+		fribidi$secondaryArchSuffix == $portVersion base
+		"
 
 Also needs adjustment in INSTALL(), use `$commandBinDir` or `$binDir` where needed
 
-		packageEntries tools \
-				"$commandBinDir"
+	packageEntries tools \
+		"$commandBinDir"
 
 ## defineDebugInfoPackage
 Check in Terminal with `readelf -S $libname | grep debug` for debug info
