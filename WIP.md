@@ -6,7 +6,9 @@
 
 ### Keep track on upcoming release for scummvm
 
-* Create recipe for media-libs/agar version 1.6.0
+* `Merged` Bump games-emulation/mednafen to version 1.29.2 (enable only for x86_64)
+
+* `Merged` Create recipe for media-libs/agar version 1.6.0 (disabled for now)
 
 * `Merged` Create recipe for def-python/python-distutils-extra version 2.47
 
