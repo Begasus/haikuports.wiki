@@ -6,6 +6,14 @@
 
 ### Keep track on upcoming release for scummvm
 
+* `Merged` Create recipe for dev-python/build version 0.8.0
+
+* `Merged` Enable python 3.10 for dev-python/wheel
+
+* `Merged` Enable python 3.10 for dev-python/importlib_metadata
+
+* `Merged` Enable python 3.10 for dev-python/setuptools_scm
+
 * `Merged` Create recipe for games-dev/mednaffe version 0.9.2
 
 * `Merged` Bump dev-util/gertty to version 1.6.0
