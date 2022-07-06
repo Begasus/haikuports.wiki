@@ -6,6 +6,26 @@
 
 ### Keep track on upcoming release for scummvm
 
+* `Merged` Create recipe for games-dev/mednaffe version 0.9.2
+
+* `Merged` Bump dev-util/gertty to version 1.6.0
+
+* `Merged` Create recipe for dev-python/typing-extentions version 4.3.0
+
+* `Merged` Create recipe for dev-python/flit-core version 3.7.1
+
+* `Merged` Create recipe for dev-python/flit version 3.7.1
+
+* `Merged` Create recipe for dev-python/pep517 version 0.12.0
+
+* `Merged` Create recipe for dev-python/tomli version 2.0.1
+
+* `Merged` Create recipe for dev-python/installer version 0.5.1
+
+* `Merged` Bump dev-python/importlib-metadata to version 4.6.1
+
+* `Merged` Bump dev-python/gitpython to version 3.1.27
+
 * `Merged` Bump games-emulation/mednafen to version 1.29.2 (enable only for x86_64)
 
 * `Merged` Create recipe for media-libs/agar version 1.6.0 (disabled for now)
