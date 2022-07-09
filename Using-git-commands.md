@@ -85,29 +85,29 @@
 
 ## Preparing for a new pull-request
 1. Make sure you are in master branch:
-    git checkout master
+* **git checkout master**
 
 2. Make sure master branch is on par (local and remote) with upstream:
-    git pull upstream master
-    git push -f origin master
+* **git pull upstream master**
+* **git push -f origin master**
 
 3. Checkout new branch:
-    git checkout -b newbranch
+* **git checkout -b newbranch**
 
 4. Make changes in you newbranch and add/remove the needed files:
-    git rm oldfile
-    git add newfile
+* **git rm oldfile**
+* **git add newfile**
 
 5. Commit changes:
-    git commit -m "newfile, update oldfile/newfile"
+* **git commit -m "newfile, update oldfile/newfile"**
 
 6. Push changes to origin:
-    git push origin newbranch
+* **git push origin newbranch**
 
 7. After merge repeat 1 + 2
 
-8. Clean new branch (remote/local)
-    git push -f origin :newbranch
-    git branch -D newbranch
+## Clean new branch (remote/local)
+* **git push -f origin :newbranch**
+* **git branch -D newbranch**
 
 This should get you back on track
