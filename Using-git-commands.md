@@ -79,6 +79,10 @@
 * **git fetch origin** (make sure the origin is setup to track remote repository with **git remote -v**)
 * **git checkout --track origin/"remote_branch"**
 
+## Change Git Remote URL
+* Change your remote repository
+* **git remote set-url origin "remote_url"**
+
 ## Preparing for a new pull-request
 1. Make sure you are in master branch:
     git checkout master
