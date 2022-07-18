@@ -39,10 +39,12 @@ for cmake:
 		$cmakeDirArgs \
 		-DCMAKE_INSTALL_BINDIR=$commandBinDir
 
-## $libVersion and $libVersionCompat
-If libraries provide sonames declare them here and in `PROVIDES=""`, you can also check the SONAME version with:
+## Check SONAME version for a library:
 
 	readelf -d /system/lib/libgit2.so.1.5.0 | grep SONAME
+
+## $libVersion and $libVersionCompat
+If libraries provide sonames declare them here and in `PROVIDES=""`:
 
 	libVersion="0.1.1"
 	libVersionCompat="$libVersion compat >= ${libVersion%%.*}"
