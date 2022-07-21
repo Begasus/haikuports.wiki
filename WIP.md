@@ -10,6 +10,8 @@
 
 * Bump media-libs/tiff4 to version 4.4.0 (PR created)
 
+* Merged Fix build for 32bit for media-libs/rtmidi version 5.0.0
+
 * `Merged` Bump dev-libs/libgit2 to version 1.5.0 (ktexteditor and fritzing needed revbump)
 
 * `Merged` Create recipe for media-libs/libpostproc version 10~20172510
