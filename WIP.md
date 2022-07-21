@@ -4,7 +4,25 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
-### Keep track on upcoming release for scummvm
+* Bump games-engines/scummvm-tools to version 2.6.0 (PR created)
+
+* Bump x11-libs/wxgtk to version 3.2.0 (needs update from tiff (PR created))
+
+* Bump media-libs/tiff4 to version 4.4.0 (PR created)
+
+* `Merged` Bump dev-libs/libgit2 to version 1.5.0 (ktexteditor and fritzing needed revbump)
+
+* `Merged` Create recipe for media-libs/libpostproc version 10~20172510
+
+* `Merged` Create recipe for media-libs/zimg version 3.0.4
+
+* `Merged` Bump dev-libs/libunistring to version 1.0
+
+* `Merged` Bump dev-libs/tinyxml2 to version 9.0.0
+
+* `Merged` Update srcGitRev for haiku-apps/trackgit (marked x86_gcc2 as broken, issue filed upstream)
+
+* `Merged` Bump games-engings/scummvm to version 2.6.0
 
 * `Merged` Create recipe for dev-python/build version 0.8.0
 
