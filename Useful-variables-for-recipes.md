@@ -269,7 +269,7 @@ ADDITIONAL_FILES="mednaffe.rdef.in"
 ## addAppDeskbarSymLink
 If you need to add a link in the Deskbar
 
-	addAppDeskbarSymLink $appsDir/Mednaffe
+	addAppDeskbarSymlink $appsDir/Mednaffe
 
 or
 
