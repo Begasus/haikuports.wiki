@@ -4,6 +4,8 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
+* Create recipe for media-sound/furnace version 0.6.1~git
+
 * Bump games-engines/scummvm-tools to version 2.6.0 (PR created)
 
 * Bump x11-libs/wxgtk to version 3.2.0 (needs update from tiff (PR created))
