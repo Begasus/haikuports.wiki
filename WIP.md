@@ -8,11 +8,11 @@
 
 * `Merged` Bump dev-libs/atk to version 2.38.0
 
-* Bump games-engines/scummvm-tools to version 2.6.0 (PR created)
+* `Merged` Bump games-engines/scummvm-tools to version 2.6.0 (PR created)
 
-* Bump x11-libs/wxgtk to version 3.2.0 (needs update from tiff (PR created))
+* `Merged` Bump x11-libs/wxgtk to version 3.2.0 (needs update from tiff (PR created))
 
-* Bump media-libs/tiff4 to version 4.4.0 (PR created)
+* `Merged` Bump media-libs/tiff4 to version 4.4.0 (PR created)
 
 * `Merged` Fix build for 32bit for media-libs/rtmidi version 5.0.0
 
