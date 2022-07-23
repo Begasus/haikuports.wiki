@@ -4,9 +4,9 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
-### Bump dev-libs/atk to version 2.38.0
+* Create recipe for media-sound/furnace version 0.6.1~git (PR created)
 
-* Create recipe for media-sound/furnace version 0.6.1~git
+* `Merged` Bump dev-libs/atk to version 2.38.0
 
 * Bump games-engines/scummvm-tools to version 2.6.0 (PR created)
 
