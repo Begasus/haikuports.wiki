@@ -6,6 +6,8 @@
 
 * Create recipe for media-sound/furnace version 0.6.1~git (PR created)
 
+* `Merged` Bump dev-libs/libusb to version 1.0.26
+
 * `Merged` Bump dev-libs/atk to version 2.38.0
 
 * `Merged` Bump games-engines/scummvm-tools to version 2.6.0 (PR created)
