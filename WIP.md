@@ -4,7 +4,11 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
-* Create recipe for media-sound/furnace version 0.6.1~git (PR created)
+* Create recipe for dev-libs/ctpl version 0.3.4
+
+* Create recipe for dev-util/geany version 1.38.0 (PR created)
+
+* `Merged` Create recipe for media-sound/furnace version 0.6.1~git
 
 * `Merged` Bump sys-libs/zlib_ng to version 2.0.6
 
@@ -12,11 +16,11 @@
 
 * `Merged` Bump dev-libs/atk to version 2.38.0
 
-* `Merged` Bump games-engines/scummvm-tools to version 2.6.0 (PR created)
+* `Merged` Bump games-engines/scummvm-tools to version 2.6.0
 
-* `Merged` Bump x11-libs/wxgtk to version 3.2.0 (needs update from tiff (PR created))
+* `Merged` Bump x11-libs/wxgtk to version 3.2.0
 
-* `Merged` Bump media-libs/tiff4 to version 4.4.0 (PR created)
+* `Merged` Bump media-libs/tiff4 to version 4.4.0
 
 * `Merged` Fix build for 32bit for media-libs/rtmidi version 5.0.0
 
