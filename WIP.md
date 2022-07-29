@@ -4,9 +4,9 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
-* Create recipe for dev-libs/ctpl version 0.3.4
-
 * Create recipe for dev-util/geany version 1.38.0 (PR created)
+
+* `Merged` Create recipe for dev-libs/ctpl version 0.3.4
 
 * `Merged` Create recipe for media-sound/furnace version 0.6.1~git
 
