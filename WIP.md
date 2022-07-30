@@ -6,7 +6,7 @@
 
 * Create recipe for dev-util/geany-plugins version 1.38.0
 
-* Create recipe for app-text/gtkspell3 version 3.0.10
+* `Merged` Create recipe for app-text/gtkspell3 version 3.0.10
 
 * Create recipe for dev-util/geany version 1.38.0 (PR created)
 
