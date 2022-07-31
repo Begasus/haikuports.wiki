@@ -4,11 +4,11 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
-* Create recipe for dev-util/geany-plugins version 1.38.0
+* `Merged` Create recipe for dev-util/geany-plugins version 1.38.0 (32bit can't be build unless geany is fixed there)
 
 * `Merged` Create recipe for app-text/gtkspell3 version 3.0.10
 
-* Create recipe for dev-util/geany version 1.38.0 (PR created)
+* `Merged` Create recipe for dev-util/geany version 1.38.0 (PR created) (32bit build is broken on buildmaster)
 
 * `Merged` Create recipe for dev-libs/ctpl version 0.3.4
 
