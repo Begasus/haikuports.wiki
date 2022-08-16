@@ -4,7 +4,15 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
-* `Merged` Create recipe for dev-util/geany-plugins version 1.38.0 (32bit can't be build unless geany is fixed there)
+* `Merged` Create python recipe for dev-python/flake8 version 5.0.4
+
+* `Merged` Create python recipe for dev-python/mccabe version 0.7.0
+
+* `Merged` Create python recipe for dev-python/pycodestyle version 2.9.1
+
+* `Merged` Create python recipe for dev-python/pyflakes version 2.5.0
+
+* `Merged` Create recipe for dev-util/geany-plugins version 1.38.0
 
 * `Merged` Create recipe for app-text/gtkspell3 version 3.0.10
 
