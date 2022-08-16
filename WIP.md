@@ -4,6 +4,10 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
+* `Merged` Create python recipe for dev-python/typogrify version 2.0.7
+
+* `Merged` Create python recipe for dev-python/smartypants version 2.0.1
+
 * `Merged` Create python recipe for dev-python/flake8 version 5.0.4
 
 * `Merged` Create python recipe for dev-python/mccabe version 0.7.0
