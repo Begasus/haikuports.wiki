@@ -4,6 +4,12 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
+* `Merged` Create recipe for dev-libs/girara version 0.3.7
+
+* `Merged` Create recipe for x11-libs/libnotify version 0.8.1
+
+* `Merged` Bump dev-libs/check to version 0.15.2, drop older recipes
+
 * `Merged` Create recipe for dev-python/typogrify version 2.0.7
 
 * `Merged` Create recipe for dev-python/smartypants version 2.0.1
