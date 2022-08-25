@@ -4,6 +4,8 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
+* `Merged` Bump net-irc/weechat to version 3.6
+
 * `Merged` Create recipe for dev-libs/girara version 0.3.7
 
 * `Merged` Create recipe for x11-libs/libnotify version 0.8.1
