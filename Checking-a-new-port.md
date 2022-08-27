@@ -66,6 +66,14 @@ Once make finishes run:
 * `make -C build install`
 
 ## Meson
+* `meson build --prefix=/boot/home/destdir` (check meson_options.txt/meson.build for options to enable/disable/set, for instance if you want to disable introspection in a build you mostly can add `-Dintrospection=false`)
+
+
+Once all dependencies have been fulfilled:
+* `ninja -C build`
+
+Once ninja finishes run:
+* `ninja -D build install`
 
 ## Useful information:
 One of my most visited sites I use when checking up on new ports or updating existing ones is [Repology](https://repology.org/), a lot of work has been done by others on several Operating Systems, sometimes patches can be found there too to fix the ones we sometimes encounter.
