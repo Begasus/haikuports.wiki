@@ -4,6 +4,16 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
+* Bump net-libs/nss to version 3.82 (move cmd's to tools package)
+
+* Bump dev-db/sqlite to version 3.39.2
+
+* `Merged` Bump dev-libs/nspr to version 4.34.1
+
+* `Merged` Bump haiku-data/ca-root-certificates to version 2022_07_19
+
+* `Merged` Bump net-libs/gnutls to version 3.7.7
+
 * `Merged` Bump net-irc/weechat to version 3.6
 
 * `Merged` Create recipe for dev-libs/girara version 0.3.7
