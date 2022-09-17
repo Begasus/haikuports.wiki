@@ -4,9 +4,11 @@
 
 ### Bump dev-rust/cargo-c to version 0.9.10 (previous build failed on buildmasters)
 
+* Bumping several vulnerable python recipes, in the process adding new ones
+
 * Bump net-libs/nss to version 3.82 (move cmd's to tools package)
 
-* Bump dev-db/sqlite to version 3.39.2
+* `Merged` Bump dev-db/sqlite to version 3.39.2
 
 * `Merged` Bump dev-libs/nspr to version 4.34.1
 
