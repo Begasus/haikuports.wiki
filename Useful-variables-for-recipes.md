@@ -20,7 +20,7 @@ A bit more complex for slunkcrypt-2022_04_24.recipe, we need to change the `_` t
 
 ## $commandBinDir and $commandSuffix
 On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to `$prefix/bin` 
-instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` too:
+instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` and `PROVIDES` too:
 
 	commandBinDir=$binDir
 	commandSuffix=$secondaryArchSuffix
@@ -28,6 +28,11 @@ instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` too:
 		commandSuffix=
 		commandBinDir=$prefix/bin
 	fi
+
+	PROVIDES="
+		projectx$secondaryArchSuffix
+		cmd:projectx$commandSuffix
+		"
 
 	BUILD()
 		runConfigure --omit-dirs binDir ./configure \
