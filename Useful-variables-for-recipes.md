@@ -1,5 +1,12 @@
 For a list of all variables and where to use them, check [Haikuporter Guidelines](https://github.com/haikuports/haikuports/wiki/HaikuPorter-Guidelines) and [Haikuporter Build-Recipes](https://github.com/haikuports/haikuports/wiki/HaikuPorter-BuildRecipes)
 
+## License
+Some sources ship with licenses not provided by [default](https://github.com/haiku/haiku/tree/master/data/system/data/licenses) in Haiku, when they do you have to put them together with your recipe
+
+	create a `licenses` directory next to your `recipe`
+	copy the existing license from source to the licenses directory
+	rename the license appropriate and add this to your recipe in LICENSES=""
+
 ## $portVersion
 For a non standard $portversion like this: `1.5.4~pl02` you need to adjust the `SOURCE_URI` and sometimes the `SOURCE_DIR`:
 
