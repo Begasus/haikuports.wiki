@@ -25,6 +25,11 @@ A bit more complex for slunkcrypt-2022_04_24.recipe, we need to change the `_` t
 	SOURCE_DIR=""
 
 
+Or to replace a . with a _ like in opencascade-7.7.0.recipe:
+
+	SOURCE_URI="https://git.dev.opencascade.org/gitweb/?p=occt.git;a=snapshot;h=refs/tags/V${portVersion//./_};sf=tgz"
+
+
 ## $commandBinDir and $commandSuffix
 On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to `$prefix/bin` 
 instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` and `PROVIDES` too:
