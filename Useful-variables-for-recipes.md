@@ -60,7 +60,8 @@ Note, this is for `autotools when using runConfigure` and `$cmakeDirArgs for cma
 for meson actually not needed, `--bindir` `always` default to `$prefix/bin` (but you can change that if you want to `install the binary in $binDir`):
 
 	BUILD()
-		meson --build --bindir=$binDir
+		meson build --buildtype=release \
+			--bindir=$bindir
 
 ## Check SONAME version for a library:
 
