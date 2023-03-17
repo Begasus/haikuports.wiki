@@ -55,6 +55,12 @@ for cmake:
 		cmake -B build -S . \
 		$cmakeDirArgs \
 		-DCMAKE_INSTALL_BINDIR=$commandBinDir
+Note, this is for `autotools when using runConfigure` and `$cmakeDirArgs for cmake` (providing it's using `GNUInstallDirs` (cmake))
+
+for meson actually not needed, `--bindir` `always` default to `$prefix/bin` (but you can change that if you want to `install the binary in $binDir`):
+
+	BUILD()
+		meson --build --bindir=$binDir
 
 ## Check SONAME version for a library:
 
