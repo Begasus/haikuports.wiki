@@ -68,6 +68,7 @@ Once make finishes run:
 ## Meson
 * `meson build --prefix=/boot/home/destdir` (check meson_options.txt/meson.build for options to enable/disable/set, for instance if you want to disable introspection in a build you mostly can add `-Dintrospection=false`)
 
+* `meson configure` (list all options available to use for meson)
 
 Once all dependencies have been fulfilled:
 * `ninja -C build`
