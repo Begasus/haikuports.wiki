@@ -63,6 +63,27 @@ for meson actually not needed, `--bindir` `always` defaults to `$prefix/bin` (bu
 		meson build --buildtype=release \
 			--bindir=$bindir
 
+## Provide binaries only for primary architecture:
+On 32bit we can provide binaries for both archtectures (x86_gcc2 and x86).
+Sometimes we only want to provide them for primary architecture only, then we can use this between PROVIDES and REQUIRES:
+
+	# we only want the binaries for primary architecture
+	if [ -z "$secondaryArchSuffix" ]; then
+	PROVIDES="$PROVIDES
+		cmd:id3convert
+		cmd:id3cp
+		cmd:id3info
+		cmd:id3tag
+		"
+	fi
+
+And in INSTALL (after make install):
+
+	# we only want the binaries for primary architecture
+	if [ -n "$secondaryArchSuffix" ]; then
+		rm -rf $binDir
+	fi
+
 ## Check SONAME version for a library:
 
 	readelf -d /system/lib/libgit2.so.1.5.0 | grep SONAME
