@@ -34,6 +34,7 @@ Or to replace a . with a _ like in opencascade-7.7.0.recipe:
 On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to `$prefix/bin` 
 instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` and `PROVIDES` too:
 
+	# On x86_gcc2 we don't want to install the commands in bin/<arch>/, but in bin/.
 	commandBinDir=$binDir
 	commandSuffix=$secondaryArchSuffix
 	if [ "$targetArchitecture" = x86_gcc2 ]; then
