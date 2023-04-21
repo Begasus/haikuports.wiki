@@ -328,3 +328,15 @@ or
 
 	addAppDeskbarSymlink $prefix/bin/solarus-launcher Solarus
 
+## patching
+Sometimes you need to change some small things in the source files, will try to put some things up here.
+If you use `PATCHES` put them up before `BUILD`.
+
+For python: some python scripts tend to start with #!/usr/bin/python, but in our case we want this to be python3
+
+	PATCH()
+	{
+		sed -i 's,\/usr/bin/env python,\/bin/env python3,g' ginsh/*.py
+		sed -i 's,\/usr/bin/env python,\/bin/env python3,g' scripts/*.py
+	}
+
