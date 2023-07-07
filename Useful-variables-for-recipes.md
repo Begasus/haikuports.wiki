@@ -295,13 +295,10 @@ resource vector_icon {
 
 In the recipe (games-emulation/mednaffe-0.9.2.recipe)
 
-```
-ADDITIONAL_FILES="mednaffe.rdef.in"
-```
+	ADDITIONAL_FILES="mednaffe.rdef.in"
 
 And this in INSTALL section after the actual `make install` (or simular)
 
-...
 	local MAJOR="`echo "$portVersion" | cut -d. -f1`"
 	local MIDDLE="`echo "$portVersion" | cut -d. -f2`"
 	local MINOR="`echo "$portVersion" | cut -d. -f3`"
@@ -318,8 +315,6 @@ And this in INSTALL section after the actual `make install` (or simular)
 		$portDir/additional-files/mednaffe.rdef.in > mednaffe.rdef
 
 	addResourcesToBinaries mednaffe.rdef $appsDir/Mednaffe
-```
-
 
 ## addAppDeskbarSymLink
 If you need to add a link in the Deskbar
