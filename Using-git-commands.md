@@ -64,6 +64,15 @@
 ```
 * **git push -f origin "branch"** (to push your local changes to your remote branch)
 
+## Add contributer, when working with multiple persons in one commit
+* Collect the name and email address for each co-author. If a person chooses to keep their email address private, you should use their GitHub-provided no-reply email to protect their privacy.
+* Type your commit message and a short, meaningful description of your changes. After your commit description, instead of a closing quotation, add two empty lines.
+* And submit the information before closing the editor:
+```
+	Co-authored-by: NAME <NAME@EXAMPLE.COM>
+	Co-authored-by: ANOTHER-NAME <ANOTHER-NAME@EXAMPLE.COM>"
+```
+
 ## Create a pull-request:
 * After you successfully pushed your local changes to your remote fork head over to github, github will show you your local changes and provide you with a link to create the pull request.
 * Check the actual pull request before filing it to see the changes made by you are what you want them to be.
