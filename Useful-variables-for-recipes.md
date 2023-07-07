@@ -316,6 +316,12 @@ And this in INSTALL section after the actual `make install` (or simular)
 
 	addResourcesToBinaries mednaffe.rdef $appsDir/Mednaffe
 
+## Rename rdef to rsrc (usefull sometimes for scripts that can't use rdef files)
+
+	# ...and to our startscript, but we can't use addResourcesToBinaries here
+	rc mame.rdef
+	resattr -o "$commandBinDir"/MAME mame.rsrc
+
 ## addAppDeskbarSymLink
 If you need to add a link in the Deskbar
 
@@ -324,12 +330,6 @@ If you need to add a link in the Deskbar
 or
 
 	addAppDeskbarSymlink $prefix/bin/solarus-launcher Solarus
-
-## Rename rdef to rsrc (usefull sometimes for scripts that can't use rdef files)
-
-	# ...and to our startscript, but we can't use addResourcesToBinaries here
-	rc mame.rdef
-	resattr -o "$commandBinDir"/MAME mame.rsrc
 
 ## Patching
 Sometimes you need to change some small things in the source files, will try to put some things up here.
