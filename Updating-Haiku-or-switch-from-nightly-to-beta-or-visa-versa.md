@@ -1,0 +1,68 @@
+# 32bit:
+## Beta 4
+```
+~> pkgman list-repos
+        Haiku
+                base-url: https://eu.hpkg.haiku-os.org/haiku/r1beta4/x86_gcc2/current
+                identifier: tag:haiku-os.org,2001:repositories/haiku/r1beta4/x86_gcc2
+                priority: 1
+        HaikuPorts
+                base-url: https://eu.hpkg.haiku-os.org/haikuports/r1beta4/x86_gcc2/current
+                identifier: tag:haikuports.org,2013:repositories/haikuports/master/x86_gcc2
+                priority: 1
+```
+
+## Nightly
+```
+~> pkgman list-repos
+        Haiku
+                base-url: https://eu.hpkg.haiku-os.org/haiku/master/x86_gcc2/current
+                identifier: tag:haiku-os.org,2001:repositories/haiku/master/x86_gcc2
+                priority: 1
+        HaikuPorts
+                base-url: https://eu.hpkg.haiku-os.org/haikuports/master/x86_gcc2/current
+                identifier: tag:haikuports.org,2013:repositories/haikuports/master/x86_gcc2
+                priority: 1
+```
+
+# 64bit:
+## Beta4
+```
+~> pkgman list-repos
+        Haiku
+                base-url:  https://eu.hpkg.haiku-os.org/haiku/r1beta4/x86_64/current
+                identifier: tag:haiku-os.org,2001:repositories/haiku/r1beta4/x86_64
+                priority:  1
+        HaikuPorts
+                base-url:  https://eu.hpkg.haiku-os.org/haikuports/r1beta4/x86_64/current
+                identifier: tag:haikuports.org,2013:repositories/haikuports/master/x86_64
+                priority:  1
+```
+## Nightly:
+```
+~> pkgman list-repos
+        Haiku
+                base-url:  https://eu.hpkg.haiku-os.org/haiku/master/x86_64/current
+                identifier: tag:haiku-os.org,2001:repositories/haiku/master/x86_64
+                priority:  1
+        HaikuPorts
+                base-url:  https://eu.hpkg.haiku-os.org/haikuports/master/x86_64/current
+                identifier: tag:haikuports.org,2013:repositories/haikuports/master/x86_64
+                priority:  1
+```
+
+# Switch from beta4 to nightly (this works on 32bit and 64bit):
+```
+pkgman drop-repo Haiku
+pkgman add-repo https://eu.hpkg.haiku-os.org/haiku/master/$(getarch)/current
+pkgman drop-repo HaikuPorts
+pkgman add-repo https://eu.hpkg.haiku-os.org/haikuports/master/$(getarch)/current
+```
+
+# Switch from nightly  to beta4 (this works on 32bit and 64bit):
+```
+pkgman drop-repo Haiku
+pkgman add-repo https://eu.hpkg.haiku-os.org/haiku/r1beta4/$(getarch)/current
+pkgman drop-repo HaikuPorts
+pkgman add-repo https://eu.hpkg.haiku-os.org/haikuports/r1beta4/$(getarch)/current
+```
