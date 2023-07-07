@@ -328,7 +328,13 @@ or
 
 	addAppDeskbarSymlink $prefix/bin/solarus-launcher Solarus
 
-## patching
+##Rrename rdef to rsrc (usefull sometimes for scripts that can't use rdef files)
+
+	# ...and to our startscript, but we can't use addResourcesToBinaries here
+	rc mame.rdef
+	resattr -o "$commandBinDir"/MAME mame.rsrc
+
+## Patching
 Sometimes you need to change some small things in the source files, will try to put some things up here.
 If you use `PATCHES` put them up before `BUILD`.
 
