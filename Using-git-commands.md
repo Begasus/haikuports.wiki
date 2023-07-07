@@ -69,8 +69,8 @@
 * Type your commit message and a short, meaningful description of your changes. After your commit description, instead of a closing quotation, add two empty lines.
 * And submit the information before closing the editor:
 ```
-	Co-authored-by: NAME <NAME@EXAMPLE.COM>
-	Co-authored-by: ANOTHER-NAME <ANOTHER-NAME@EXAMPLE.COM>"
+	Co-authored-by: name <name@example.com>
+	Co-authored-by: another-name <another-name@example.com>"
 ```
 
 ## Create a pull-request:
