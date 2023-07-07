@@ -3,6 +3,10 @@
 ```
 pkgman full-sync
 ```
+
+**CAUTION!** Look at the list presented that will be updated, sometimes packages will be removed for unresolved dependencies, if you like to keep them, make backups for those if you proceed or abort the update!
+
+If you are ok with the update:
 Confirm with `Enter`
 
 # List used repositories
