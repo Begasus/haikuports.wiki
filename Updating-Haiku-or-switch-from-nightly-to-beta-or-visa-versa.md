@@ -1,5 +1,18 @@
-# 32bit:
-## Beta 4
+# Update system
+## In Terminal type:
+```
+pkgman full-sync
+```
+Confirm with `Enter`
+
+# List used repositories
+## In Terminal type:
+```
+pkgman list-repos
+```
+
+## 32bit:
+### Beta 4
 ```
 ~> pkgman list-repos
         Haiku
@@ -12,7 +25,7 @@
                 priority: 1
 ```
 
-## Nightly
+### Nightly
 ```
 ~> pkgman list-repos
         Haiku
@@ -25,8 +38,8 @@
                 priority: 1
 ```
 
-# 64bit:
-## Beta4
+## 64bit:
+### Beta4
 ```
 ~> pkgman list-repos
         Haiku
@@ -38,7 +51,7 @@
                 identifier: tag:haikuports.org,2013:repositories/haikuports/master/x86_64
                 priority:  1
 ```
-## Nightly:
+### Nightly:
 ```
 ~> pkgman list-repos
         Haiku
