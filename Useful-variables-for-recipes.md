@@ -316,6 +316,10 @@ And this in INSTALL section after the actual `make install` (or simular)
 
 	addResourcesToBinaries mednaffe.rdef $appsDir/Mednaffe
 
+In cases where you checked out a git commit and end up with a recipe named: *~git.recipe, you need to cut off the ~git part for the portVersion:
+
+	local MINOR="`echo "$portVersion" | cut -d. -f3 | cut -d~ -f1`"
+
 ## Rename rdef to rsrc (usefull sometimes for scripts that can't use rdef files)
 
 	# ...and to our startscript, but we can't use addResourcesToBinaries here
@@ -330,6 +334,10 @@ If you need to add a link in the Deskbar
 or
 
 	addAppDeskbarSymlink $prefix/bin/solarus-launcher Solarus
+
+or
+
+	addAppDeskbarSymlink $commandBindDir/MAME
 
 ## Patching
 Sometimes you need to change some small things in the source files, will try to put some things up here.
