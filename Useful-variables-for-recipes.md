@@ -297,9 +297,11 @@ In the recipe (games-emulation/mednaffe-0.9.2.recipe)
 
 ```
 ADDITIONAL_FILES="mednaffe.rdef.in"
+```
+
+And this in INSTALL section after the actual `make install` (or simular)
 
 ...
-
 	local MAJOR="`echo "$portVersion" | cut -d. -f1`"
 	local MIDDLE="`echo "$portVersion" | cut -d. -f2`"
 	local MINOR="`echo "$portVersion" | cut -d. -f3`"
@@ -328,7 +330,7 @@ or
 
 	addAppDeskbarSymlink $prefix/bin/solarus-launcher Solarus
 
-##Rrename rdef to rsrc (usefull sometimes for scripts that can't use rdef files)
+## Rename rdef to rsrc (usefull sometimes for scripts that can't use rdef files)
 
 	# ...and to our startscript, but we can't use addResourcesToBinaries here
 	rc mame.rdef
