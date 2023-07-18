@@ -339,6 +339,10 @@ or
 
 	addAppDeskbarSymlink $commandBindDir/MAME
 
+for a link in the Preferences menu:
+
+	addPreferencesDeskbarSymlink $prefix/bin/tuxpaint-config "Tux Paint Config"
+
 ## Patching
 Sometimes you need to change some small things in the source files, will try to put some things up here.
 If you use `PATCHES` put them up before `BUILD`.
