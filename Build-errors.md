@@ -34,3 +34,34 @@ In file included from gtiff.h:39,
 </details>
 
 * Sollution? Add `export CXXFLAGS="-fpermissive"` before configure starts, on 32bit I had to pass `--with-unix-stdio-64=no` to configure
+
+## Cmake linking error
+```
+CMake Error at /boot/system/lib/cmake/KF5IMAP/KF5IMAPTargets.cmake:93 (message):
+  The imported target "KF5::kimaptest" references the file
+
+     "/boot/system/lib/libkimaptest.a"
+
+  but this file does not exist.  Possible reasons include:
+
+  * The file was deleted, renamed, or moved to another location.
+
+  * An install or uninstall procedure did not complete successfully.
+
+  * The installation package was faulty and contained
+
+     "/boot/system/lib/cmake/KF5IMAP/KF5IMAPTargets.cmake"
+
+  but not all the files it references.
+
+Call Stack (most recent call first):
+  /boot/system/lib/cmake/KF5IMAP/KF5IMAPConfig.cmake:36 (include)
+  CMakeLists.txt:73 (find_package)
+```
+
+In this case the static library was moved to $developLibDir and can't be found in $libDir, sollution, after install do some sed magic:
+```
+	sed -i 's,${_IMPORT_PREFIX}/lib',$developDir/lib, \
+		$libDir/cmake/KF5IMAP/KF5IMAPTargets-release.cmake
+```
+
