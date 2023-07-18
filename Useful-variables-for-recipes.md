@@ -345,7 +345,7 @@ for a link in the Preferences menu:
 
 ## Patching
 Sometimes you need to change some small things in the source files, will try to put some things up here.
-If you use `PATCHES` put them up before `BUILD`.
+If you use `PATCH` put them up before `BUILD`.
 
 For python: some python scripts tend to start with #!/usr/bin/python, but in our case we want this to be python3
 
