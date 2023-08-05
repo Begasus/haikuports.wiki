@@ -355,3 +355,21 @@ For python: some python scripts tend to start with #!/usr/bin/python, but in our
 		sed -i 's,\/usr/bin/env python,\/bin/env python3,g' scripts/*.py
 	}
 
+
+## Target architectures
+If you need a local variable that is only needed for a specific architecture you could use something like this
+
+	local yearArg
+	if [ $targetArchitecture = x86_gcc2 ]; then
+		yearArg="--disable-year2038"
+	fi
+
+In this case you pass the variable to configure
+
+	runConfigure --omit-dirs binDir ./configure --bindir=$commandBinDir \
+		--disable-nls \
+		--disable-gcc-warnings \
+		LDFLAGS="-lnetwork" CFLAGS="-D_BSD_SOURCE" \
+		FORCE_UNSAFE_CONFIGURE=1 \
+		$yearArg
+
