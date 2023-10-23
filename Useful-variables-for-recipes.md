@@ -322,9 +322,11 @@ In cases where you checked out a git commit and end up with a recipe named: *~gi
 
 ## Rename rdef to rsrc (usefull sometimes for scripts that can't use rdef files)
 
-	# ...and to our startscript, but we can't use addResourcesToBinaries here
-	rc mame.rdef
-	resattr -o "$commandBinDir"/MAME mame.rsrc
+	# Installing extra-attribs
+	rc frogatto.rdef
+
+	settype -t application/x-vnd.Be-elfexecutable $appsDir/Frogatto4
+	resattr -o $appsDir/Frogatto4 frogatto.rsrc
 
 ## addAppDeskbarSymLink
 If you need to add a link in the Deskbar
