@@ -121,6 +121,6 @@
 
 This should get you back on track
 
-8. Master branch ahead of upstream master
+## Master branch ahead of upstream master
 * **git rebase upstream/master**
 * **git push -f origin master**
