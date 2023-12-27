@@ -225,6 +225,12 @@ Or:
 
 Some more information on using sed: https://www.geeksforgeeks.org/sed-command-in-linux-unix-with-examples/
 
+## fixCmake
+Sometimes cmake configuration files hardcode there headers path to "/include", to fix this you could use:
+
+	sed -i 's,\/include,/'${relativeIncludeDir}',g' \
+		$libDir/cmake/QXmppQt5/QXmpp.cmake
+
 ## Remove multiple libtool files in one go in INSTALL()
 
 	find "$libDir" -name '*.la' -delete
