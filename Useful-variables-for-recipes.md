@@ -225,11 +225,21 @@ Or:
 
 Some more information on using sed: https://www.geeksforgeeks.org/sed-command-in-linux-unix-with-examples/
 
-## fixCmake
+## fixCMake
 Sometimes cmake configuration files hardcode there headers path to "/include", to fix this you could use:
 
 	sed -i 's,\/include,/'${relativeIncludeDir}',g' \
 		$libDir/cmake/QXmppQt5/QXmpp.cmake
+
+Or:
+
+	if [ -n "$secondaryArchSuffix" ]; then
+	sed -e 's|_IMPORT_PREFIX}/include|_IMPORT_PREFIX}/develop/headers/x86|' -i \
+		$libDir/cmake/tvision/tvision-config.cmake
+	else
+	sed -e 's|_IMPORT_PREFIX}/include|_IMPORT_PREFIX}/develop/headers|' -i \
+		$libDir/cmake/tvision/tvision-config.cmake
+	fi
 
 ## Remove multiple libtool files in one go in INSTALL()
 
@@ -380,4 +390,3 @@ In this case you pass the variable to configure
 		LDFLAGS="-lnetwork" CFLAGS="-D_BSD_SOURCE" \
 		FORCE_UNSAFE_CONFIGURE=1 \
 		$yearArg
-
