@@ -83,3 +83,8 @@ pkgman add-repo https://eu.hpkg.haiku-os.org/haiku/r1beta4/$(getarch)/current
 pkgman drop-repo HaikuPorts
 pkgman add-repo https://eu.hpkg.haiku-os.org/haikuports/r1beta4/$(getarch)/current
 ```
+
+# Troubleshooting: nightlies tend to brake sometimes, reverting to a previous state is easy with:
+```
+pkgman install /system/packages/administrative/{date}/*.hpkg
+```
