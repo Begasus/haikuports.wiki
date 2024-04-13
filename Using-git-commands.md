@@ -127,5 +127,5 @@ This should get you back on track
 
 ## Git says that a deleted file would be overwritten by merge
 * **git add .**
-* **git stash**
+* **git stash -u**
 * **git pull origin "branchname"**
