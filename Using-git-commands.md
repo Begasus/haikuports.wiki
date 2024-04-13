@@ -124,3 +124,8 @@ This should get you back on track
 ## Master branch ahead of upstream master
 * **git rebase upstream/master**
 * **git push -f origin master**
+
+## Git says that a deleted file would be overwritten by merge
+* **git add .**
+* **git stash**
+* **git pull origin "branchname"**
