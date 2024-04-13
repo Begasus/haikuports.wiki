@@ -125,7 +125,7 @@ This should get you back on track
 * **git rebase upstream/master**
 * **git push -f origin master**
 
-## Git says that a deleted file would be overwritten by merge
+## Git says that a deleted file would be overwritten by merge **(make backups!!!)**
 * **git add .**
 * **git stash -u**
 * **git pull origin "branchname"**
