@@ -390,3 +390,24 @@ In this case you pass the variable to configure
 		LDFLAGS="-lnetwork" CFLAGS="-D_BSD_SOURCE" \
 		FORCE_UNSAFE_CONFIGURE=1 \
 		$yearArg
+
+## KDE and reuse tool
+reuse is a python tool to understand how your project is licensed.
+It's not packaged so let's (for now) use pip to install and test this in the recipe.
+
+In TEST_REQUIRES put:
+
+	TEST_REQUIRES="
+		cmd:python3
+		cmd:pip3
+		"
+
+Then in TEST() put (test case example):
+
+	TEST()
+	{
+		pip3 install --user reuse
+		export LIBRARY_PATH="$sourceDir/build/bin${LIBRARY_PATH:+:$LIBRARY_PATH}"
+		ctest --test-dir build --output-on-failure
+		pip3 uninstall reuse -y
+	}
