@@ -13,8 +13,10 @@ Checking the recipe I saw dependencies for:
 Our current version is 1.83.0, so this would be a first dependency bump
 
 Change the required version in the osl-1.11.17.0.recipe from:
+
 	`devel:libboost_system$secondaryArchSuffix >= 1.70.0`
 to
+
 	`devel:libboost_system$secondaryArchSuffix >= 1.83.0` (and the related boost libraries mentioned in there)
 
 This is the easy part.
