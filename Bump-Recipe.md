@@ -113,7 +113,30 @@ to
 
 This fixes the provides, and takes care it doesn't interfere with other available versions.
 
-OK, rebuild openimageio should go well now, time to finish up on osl.
+OK, rebuild openimageio should go well.
+
+A quick check with the tools provided by openimageio revealed that libnetwork is not used/linked in:
+
+Run one of the tools in Terminal showed us:
+
+```
+~> oiiotool 
+runtime_loader: /boot/system/lib/libOpenImageIO.so.2.3.10: Could not resolve symbol 'connect'
+resolve symbol "connect" returned: -2147478780
+runtime_loader: /boot/system/lib/libOpenImageIO.so.2.3.10: Troubles relocating: Symbol not found
+```
+
+So updating that part in the patchset (showing the diff for it here) fixed that:
+
+```diff
+-if (__HAIKU__)
+-    target_link_libraries (OpenImageIO network)
++if (HAIKU)
++    target_link_libraries (OpenImageIO PRIVATE network)
++endif()
+```
+
+Time to finish up on osl.
 
 **Taking in considerations mentioned above**, launch a build.
 
@@ -202,3 +225,5 @@ to
 Change the requirements in `REQUIRES` according to the correct versions for `LLVM 12` and `EXR`
 
 This should get you both an updated openimageio and osl package.
+
+PS, PR for OIIO is already filed, and OSL is in the making, this could serve as an example for some that would like to check existing recipes and eventually try to update their packages to a new version, being local or as a preparation to upstream this to haikuports.

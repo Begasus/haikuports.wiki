@@ -125,6 +125,15 @@ This should get you back on track
 * **git rebase upstream/master**
 * **git push -f origin master**
 
+## Conflicting files in branch
+* **git checkout master**
+* **git pull**
+* **git checkout branchname**
+* **git merge master** (... resolve any conflicts ... )
+* **git add** (files that were conflicted)
+* **git commit -m "message"**
+* **git push --force-with-lease branchname**
+
 ## Git says that a deleted file would be overwritten by merge **(make backups!!!)**
 * **git add .**
 * **git stash -u**

@@ -1,3 +1,4 @@
+
 For a list of all variables and where to use them, check [Haikuporter Guidelines](https://github.com/haikuports/haikuports/wiki/HaikuPorter-Guidelines) and [Haikuporter Build-Recipes](https://github.com/haikuports/haikuports/wiki/HaikuPorter-BuildRecipes)
 
 ## License
@@ -6,6 +7,7 @@ Some sources ship with licenses not provided by [default](https://github.com/hai
 	create a `licenses` directory next to your `recipe`
 	copy the existing license from source to the licenses directory
 	rename the license appropriate and add this to your recipe in LICENSES=""
+
 
 ## $portVersion
 For a non standard $portversion like this: `1.5.4~pl02` you need to adjust the `SOURCE_URI` and sometimes the `SOURCE_DIR`:
@@ -126,6 +128,14 @@ In packages with multiple libraries and different sonames you could use a bit mo
 		lib:libiso9660++$secondaryArchSuffix = $libiso9660xxVersionCompat
 		lib:libudf$secondaryArchSuffix = $libudfVersionCompat
 		"
+
+If $libVersion is the same as $portVersion (eg breeze_icons6-6.8.0.recipe)
+
+	libVersion="$portVersion"
+
+If $libVersion is not the same as $portVersion (eg breeze_icons6-6.8.0~rc1.recipe)
+
+	libVersion="${portVersion/\~rc1/}"
 
 ## Skip command provided in both PRIMARY and SECONDARY ARCHITECTURE
 If a package builds for both gcc2 and gcc8 you might want to skip the commands for `SECONDARY_ARCHITECTURE=""`:
