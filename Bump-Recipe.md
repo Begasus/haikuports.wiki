@@ -3,9 +3,11 @@ Checking/updating ports dependencies:
 TAKE CARE! Make backups/copies from existing recipes before you start with this!
 
 For instance:
+
 Bump osl from `osl-1.11.14.2.recipe` to `osl-1.11.17.0.recipe`.
 
 Checking the recipe I saw dependencies for:
+
 	`devel:libboost_system$secondaryArchSuffix >= 1.70.0` (and related boost libraries)
 
 Our current version is 1.83.0, so this would be a first dependency bump
@@ -18,11 +20,13 @@ to
 This is the easy part.
 
 Next thing I see in dependencies is:
+
 	`devel:libOpenEXR_3_0$secondaryArchSuffix`
 
 Our latest version is 3.2.2 and provides another version for the library
 
 Change that line from:
+
 	`devel:libOpenEXR_3_0$secondaryArchSuffix`
 to
 	`devel:libOpenEXR_3_2$secondaryArchSuffix`
@@ -30,6 +34,7 @@ to
 This one is a bit more tricky as not all provide the _3.2 suffix, for this, check the openexr32.3.2.2.recipe
 
 To ease the process I commented out the other openexr dependencies in BUILD_REQUIRES as:
+
 ```
 #	devel:libIex_3_0$secondaryArchSuffix
 #	devel:libIlmThread_3_0$secondaryArchSuffix
@@ -46,9 +51,11 @@ This will still pick up the openexr32_devel package with the needed parts.
 Next problem is that openimageio also needs dependency update:
 
 First one is:
+
 	`devel:libboost_system$secondaryArchSuffix >= 1.69.0`
 
 Change this in the openimageio-2.3.10.0.recipe to:
+
 	`devel:libboost_system$secondaryArchSuffix >= 1.83.0`
 
 Simular thing as with osl, change the dependencies for openimageio, make a REVISION bump (+1)
@@ -58,6 +65,7 @@ Make the adjustments in `REQUIRES` and `BUILD_REQUIRES` for openexr.
 
 Like in REQUIRES:
 Change from:
+
 ```
 	lib:libIex_3_0$secondaryArchSuffix
 	lib:libIlmThread_3_0$secondaryArchSuffix
@@ -67,7 +75,9 @@ Change from:
 	lib:libOpenEXR_3_0$secondaryArchSuffix
 	lib:libOpenEXRUtil_3_0$secondaryArchSuffix
 ```
+
 to
+
 ```
 	lib:libIex_3_2$secondaryArchSuffix
 	lib:libIlmThread_3_2$secondaryArchSuffix
@@ -81,6 +91,7 @@ to
 OK, think you're done? Nope.
 
 Checking the devel package for openimgeio I see it provides:
+
 ```
 	libOpenImageIO.so.2.3.10
 	libOpenImageIO.so.2.3
@@ -88,11 +99,14 @@ Checking the devel package for openimgeio I see it provides:
 ```
 
 Our libVersionCompat declares this as:
+
 	`libOpenImageIO.so.2` which should be `2.3.10 compat = 2.3`
 
 So change the libVersionCompat from:
+
 	`libVersionCompat="$libVersion compat >= ${libVersion%%.*}"`
 to
+
 	`libVersionCompat="$libVersion compat >= ${libVersion%.*}"`
 
 This fixes the provides, and takes care it doesn't interfere with other available versions.
@@ -102,27 +116,36 @@ OK, rebuild openimageio should go well now, time to finish up on osl.
 **Taking in considerations mentioned above**, launch a build.
 
 The initial thought of updating osl was to bump the LLVM version used in there, which is still `LLVM 9`
+
 We want to bump this to `LLVM 12`, so adjust the references in the new recipe for this like:
 Change:
+
 	`devel:libLLVM_9$secondaryArchSuffix`
 to
+
 	`devel:libLLVM_12$secondaryArchSuffix`
 
 and
+
 	`cmd:clang_9`
 to
+
 	`cmd:clang_12`
 
 OpenImageIO version requested is still 2.2 which has been obsoleted
 Change:
+
 	`devel:libOpenImageIO$secondaryArchSuffix >= 2.2`
 to
+
 	`devel:libOpenImageIO$secondaryArchSuffix`
 
 cmd:python is still used in there, we don't use that and take the default one:
 Change:
+
 	`cmd:python`
 to
+
 	`cmd:python3`
 
 Comment out PATCHES for now
@@ -149,11 +172,15 @@ Like I found for this one at [Fedora](https://src.fedoraproject.org/rpms/opensha
 
 Then understanding what happened, add the next in your recipe:
 in `BUILD()` add to the cmake command:
+
 		`-DCMAKE_CXX_STANDARD=17 \`
+
 after `CMAKE_BUILD_TYPE`
 
 Next error "/bin/sh: line 1: python: command not found"
+
 Add a PATCH() function (found at Fedora) to fix the python versioning:
+
 ```
 	PATCH()
 	{
@@ -164,8 +191,10 @@ Add a PATCH() function (found at Fedora) to fix the python versioning:
 
 Running the final INSTALL part will show an error that the libVersion for the debug package is wrong
 Change:
+
 	`libVersion="1.11.14"`
 to
+
 	`libVersion="1.11.17"`
 
 Change the requirements in `REQUIRES` according to the correct versions for `LLVM 12` and `EXR`
