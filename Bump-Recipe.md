@@ -136,9 +136,12 @@ For SOURCE_URI open the downloaded archive in Expander and check it's content, t
 
 Time to build:
 Cmake throws the first error:
+
 	`error: invoking cmake without CMAKE_BUILD_TYPE specified!`
 add
+
 	`-DCMAKE_BUILD_TYPE=Release \`
+
 to the recipe just after `$cmakeDirArgs`
 
 cmake throws the second error _LLVM 10+ requires C++14 or higher (was 11)_., luckaly this is a known thing and fixes can be found through repology.
