@@ -32,6 +32,11 @@ Or to replace a . with a _ like in opencascade-7.7.0.recipe:
 	SOURCE_URI="https://git.dev.opencascade.org/gitweb/?p=occt.git;a=snapshot;h=refs/tags/V${portVersion//./_};sf=tgz"
 
 
+Another one is libkdegames where portVersion is 25.04.0 and libVersion is 6.0.250400
+
+	libVersion="6.0.${portVersion//./}0"
+
+
 ## $commandBinDir and $commandSuffix
 On x86_gcc2 if primary doesn't build (!x86_gcc2) then move binaries to `$prefix/bin` 
 instead of `$binDir` `($prefix/bin/x86)` needs the adjustment in `BUILD()` and `PROVIDES` too:
