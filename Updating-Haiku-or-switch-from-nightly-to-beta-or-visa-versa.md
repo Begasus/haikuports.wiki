@@ -84,6 +84,9 @@ pkgman drop-repo HaikuPorts
 pkgman add-repo https://eu.hpkg.haiku-os.org/haikuports/r1beta4/$(getarch)/current
 ```
 
+# Switch with the application Repositories (in Preferences menu)
+
+![Repositories](https://i.ibb.co/1jJ68rg/Repositories.png)
 # Troubleshooting: nightlies tend to brake sometimes, reverting to a previous state is easy with:
 ```
 pkgman install /system/packages/administrative/{date}/*.hpkg
