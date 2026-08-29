@@ -16,15 +16,15 @@ pkgman list-repos
 ```
 
 ## 32bit:
-### Beta 4
+### R1B6
 ```
 ~> pkgman list-repos
         Haiku
-                base-url: https://eu.hpkg.haiku-os.org/haiku/r1beta4/x86_gcc2/current
+                base-url: https://eu.hpkg.haiku-os.org/haiku/r1beta6/x86_gcc2/current
                 identifier: tag:haiku-os.org,2001:repositories/haiku/r1beta4/x86_gcc2
                 priority: 1
         HaikuPorts
-                base-url: https://eu.hpkg.haiku-os.org/haikuports/r1beta4/x86_gcc2/current
+                base-url: https://eu.hpkg.haiku-os.org/haikuports/r1beta6/x86_gcc2/current
                 identifier: tag:haikuports.org,2013:repositories/haikuports/master/x86_gcc2
                 priority: 1
 ```
@@ -43,15 +43,15 @@ pkgman list-repos
 ```
 
 ## 64bit:
-### Beta4
+### R1B6
 ```
 ~> pkgman list-repos
         Haiku
-                base-url:  https://eu.hpkg.haiku-os.org/haiku/r1beta4/x86_64/current
+                base-url:  https://eu.hpkg.haiku-os.org/haiku/r1beta6/x86_64/current
                 identifier: tag:haiku-os.org,2001:repositories/haiku/r1beta4/x86_64
                 priority:  1
         HaikuPorts
-                base-url:  https://eu.hpkg.haiku-os.org/haikuports/r1beta4/x86_64/current
+                base-url:  https://eu.hpkg.haiku-os.org/haikuports/r1beta6/x86_64/current
                 identifier: tag:haikuports.org,2013:repositories/haikuports/master/x86_64
                 priority:  1
 ```
@@ -68,7 +68,7 @@ pkgman list-repos
                 priority:  1
 ```
 
-# Switch from beta4 to nightly (this works on 32bit and 64bit):
+# Switch from R1B6 to nightly (this works on 32bit and 64bit):
 ```
 pkgman drop-repo Haiku
 pkgman add-repo https://eu.hpkg.haiku-os.org/haiku/master/$(getarch)/current
@@ -76,12 +76,12 @@ pkgman drop-repo HaikuPorts
 pkgman add-repo https://eu.hpkg.haiku-os.org/haikuports/master/$(getarch)/current
 ```
 
-# Switch from nightly  to beta4 (this works on 32bit and 64bit):
+# Switch from nightly to R1B6 (this works on 32bit and 64bit):
 ```
 pkgman drop-repo Haiku
-pkgman add-repo https://eu.hpkg.haiku-os.org/haiku/r1beta4/$(getarch)/current
+pkgman add-repo https://eu.hpkg.haiku-os.org/haiku/r1beta6/$(getarch)/current
 pkgman drop-repo HaikuPorts
-pkgman add-repo https://eu.hpkg.haiku-os.org/haikuports/r1beta4/$(getarch)/current
+pkgman add-repo https://eu.hpkg.haiku-os.org/haikuports/r1beta6/$(getarch)/current
 ```
 
 # Switch with the application Repositories (in Preferences menu)
